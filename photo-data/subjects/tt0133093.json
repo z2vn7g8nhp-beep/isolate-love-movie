@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTBiZmRjYzItNDMwNS00M2NjLWJlODEtNThjM2E0MTM3ZDQ0XkEyXkFqcGc@._V1_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-28T17:30:33.034Z",
-      "checkedAt": "2026-11-28T17:30:33.034Z"
+      "updatedAt": "2026-11-28T19:38:21.149Z",
+      "checkedAt": "2026-11-28T19:38:21.149Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODQzIiwib2Zmc2V0Ijo1NDB9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODQzIiwib2Zmc2V0Ijo1NTJ9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2871876489.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2871876489.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2871876489/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2805689471.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2805689471.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2805689471/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2805689470.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2805689470.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2805689470/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2805689466.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2805689466.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2805689466/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2805689460.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2805689460.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2805689460/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2751759266.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2751759266.jpg",
-          "title": "第一次看4K模式画质非常惊艳，手里的影碟可以丢弃了",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2751759266/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2751759257.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2751759257.jpg",
-          "title": "第一次看4K模式画质非常惊艳，手里的影碟可以丢弃了",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2751759257/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2751759252.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2751759252.jpg",
-          "title": "第一次看4K模式画质非常惊艳，手里的影碟可以丢弃了",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2751759252/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2751759242.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2751759242.jpg",
-          "title": "第一次看4K模式画质非常惊艳，手里的影碟可以丢弃了",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2751759242/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2687573601.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2687573601.jpg",
-          "title": "今年第四部上映，兄弟变姐妹了。。。",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2687573601/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2687108607.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2687108607.jpg",
-          "title": "凯瑞 安 莫斯真是太美了",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2687108607/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2685033812.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2685033812.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2685033812/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/l/public/p2685030055.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2685030055.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2630806341/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806338.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806338.jpg",
+          "title": "01:01:35",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806338/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2630806335.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2630806335.jpg",
+          "title": "01:08:05",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806335/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2630806334.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2630806334.jpg",
+          "title": "01:07:45",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806334/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806333.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806333.jpg",
+          "title": "01:07:38",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806333/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806330.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806330.jpg",
+          "title": "01:04:04 Cypher",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806330/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806329.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806329.jpg",
+          "title": "01:05:23",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806329/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806328.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806328.jpg",
+          "title": "01:06:04",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806328/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806327.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806327.jpg",
+          "title": "01:05:12 Cypher",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806327/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2630806304.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2630806304.jpg",
+          "title": "00:54:03 Morpheus",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806304/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2630806295.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2630806295.jpg",
+          "title": "00:54:39",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806295/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2630806294.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2630806294.jpg",
+          "title": "00:59:52",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806294/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2630806293.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2630806293.jpg",
+          "title": "00:58:10 Neo",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2630806293/"
         }
       ],
-      "updatedAt": "2026-11-28T17:30:33.444Z",
-      "checkedAt": "2026-11-28T17:30:33.444Z"
+      "updatedAt": "2026-11-28T19:38:21.582Z",
+      "checkedAt": "2026-11-28T19:38:21.582Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -3458,9 +3456,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Matrix%201999%20stills"
         }
       ],
-      "updatedAt": "2026-11-28T17:30:36.255Z",
-      "checkedAt": "2026-11-28T17:30:36.255Z"
+      "updatedAt": "2026-11-28T19:38:24.415Z",
+      "checkedAt": "2026-11-28T19:38:24.415Z"
     }
   },
-  "checkedAt": "2026-11-28T17:30:36.258Z"
+  "checkedAt": "2026-11-28T19:38:24.418Z"
 }
