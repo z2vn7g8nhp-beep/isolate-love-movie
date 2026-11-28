@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BODA2MGJjNDMtMTMzYi00NTMwLWE3MmMtZGVkNzExNzMyMzgxXkEyXkFqcGc@._V1_.jpg",
@@ -417,8 +419,8 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-28T16:31:34.541Z",
-      "checkedAt": "2026-11-28T16:31:34.541Z"
+      "updatedAt": "2026-11-28T18:26:34.205Z",
+      "checkedAt": "2026-11-28T18:26:34.205Z"
     },
     "douban": {
       "nextCursor": null,
@@ -429,7 +431,7 @@
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-11-28T16:31:42.770Z",
+      "checkedAt": "2026-11-28T18:26:37.550Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1240,11 +1242,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Spike%20Fearn%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/1c/a5/d0/1ca5d0750b9d617ba75b65443d330668.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/1c/a5/d0/1ca5d0750b9d617ba75b65443d330668.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Spike%20Fearn%20portrait"
         }
       ],
-      "updatedAt": "2026-11-28T16:31:45.779Z",
-      "checkedAt": "2026-11-28T16:31:45.779Z"
+      "updatedAt": "2026-11-28T18:26:40.442Z",
+      "checkedAt": "2026-11-28T18:26:40.442Z"
     }
   },
-  "checkedAt": "2026-11-28T16:31:45.782Z"
+  "checkedAt": "2026-11-28T18:26:40.446Z"
 }
