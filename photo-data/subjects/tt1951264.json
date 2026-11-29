@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTQ1OTA2NjI1M15BMl5BanBnXkFtZTgwNTM1OTM1MDE@._V1_.jpg",
@@ -1219,11 +1217,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-29T15:27:42.377Z",
-      "checkedAt": "2026-11-29T15:27:42.377Z"
+      "updatedAt": "2026-11-29T17:28:40.387Z",
+      "checkedAt": "2026-11-29T17:28:40.387Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiI2ODc0NDU2Iiwib2Zmc2V0Ijo0MDh9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiI2ODc0NDU2Iiwib2Zmc2V0Ijo0MjB9",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,17 +1709,17 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt1951264/4ca32e17c9fa4e3f88108b4f.webp"
         }
       ],
-      "updatedAt": "2026-11-29T15:27:42.826Z",
-      "checkedAt": "2026-11-29T15:27:42.826Z",
+      "updatedAt": "2026-11-29T17:28:40.752Z",
+      "checkedAt": "2026-11-29T17:28:40.752Z",
       "previewLimit": 48
     },
     "pinterest": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
         {
           "url": "https://i.pinimg.com/originals/ae/9a/84/ae9a84b0c3300da4b2f06b2135e1c30d.jpg",
@@ -2570,11 +2568,21 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/7a/62/a8/7a62a8960fe623b4a11a1fc5436e1984.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/7a/62/a8/7a62a8960fe623b4a11a1fc5436e1984.jpg",
+          "title": "Catching Fire was fantastic!",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/159807486751419396/",
+          "retrievedVia": "public-pin-widget"
         }
       ],
-      "updatedAt": "2026-11-29T15:27:45.833Z",
-      "checkedAt": "2026-11-29T15:27:45.833Z"
+      "updatedAt": "2026-11-29T17:28:48.676Z",
+      "checkedAt": "2026-11-29T17:28:48.676Z"
     }
   },
-  "checkedAt": "2026-11-29T15:27:45.836Z"
+  "checkedAt": "2026-11-29T17:28:48.678Z"
 }
