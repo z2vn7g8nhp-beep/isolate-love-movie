@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTQzMjkwNTQ2OF5BMl5BanBnXkFtZTgwNTQ4MTQ4MTE@._V1_FMjpg_UX1000_.jpg",
@@ -719,125 +717,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-29T08:00:16.409Z",
-      "checkedAt": "2026-11-29T08:00:16.409Z"
+      "updatedAt": "2026-11-29T10:40:44.520Z",
+      "checkedAt": "2026-11-29T10:40:44.520Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDEyNTMxIiwib2Zmc2V0Ijo4NTJ9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDEyNTMxIiwib2Zmc2V0Ijo4NjR9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2456089457.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2456089457.jpg",
-          "title": "2007 独立精神奖（Film Independent Spirit Awards） 最佳男主角 《半个尼尔森》",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2456089457/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2453966238.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2453966238.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2453966238/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2444768400.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2444768400.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768400/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2444768367.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2444768367.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768367/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2444768268.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2444768268.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768268/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2444768211.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2444768211.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768211/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2444768113.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2444768113.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768113/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2444768094.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2444768094.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2444768094/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2437027087.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2437027087.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2437027087/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2437026955.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2437026955.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2437026955/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2437026799.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2437026799.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2437026799/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2437026518.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2437026518.jpg",
-          "title": "Ryan Gosling · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27218223/photo/2437026518/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/l/public/p2437025805.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2437025805.jpg",
@@ -1809,18 +1699,126 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27218223/photo/2258533892/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2258533845.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2258533845.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2258533845/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215920106.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215920106.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215920106/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2215920080.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2215920080.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215920080/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2215917883.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2215917883.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215917883/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2215917683.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2215917683.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215917683/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215917465.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215917465.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215917465/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215916264.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215916264.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215916264/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2215915570.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2215915570.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215915570/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215914004.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215914004.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215914004/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215913966.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215913966.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215913966/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215913914.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215913914.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215913914/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2215913906.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2215913906.jpg",
+          "title": "Ryan Gosling · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27218223/photo/2215913906/"
         }
       ],
-      "updatedAt": "2026-11-29T08:00:16.919Z",
-      "checkedAt": "2026-11-29T08:00:16.919Z"
+      "updatedAt": "2026-11-29T10:40:45.140Z",
+      "checkedAt": "2026-11-29T10:40:45.140Z"
     },
     "pinterest": {
       "nextCursor": null,
       "indexOffset": 71,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
         {
           "url": "https://i.pinimg.com/564x/88/c8/eb/88c8eb4210b6dd4b27c5a21a424ed1e1.jpg",
@@ -2678,9 +2676,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Ryan%20Gosling%20portrait"
         }
       ],
-      "updatedAt": "2026-11-29T08:00:19.689Z",
-      "checkedAt": "2026-11-29T08:00:19.689Z"
+      "updatedAt": "2026-11-29T10:40:52.836Z",
+      "checkedAt": "2026-11-29T10:40:52.836Z"
     }
   },
-  "checkedAt": "2026-11-29T08:00:19.692Z"
+  "checkedAt": "2026-11-29T10:40:52.837Z"
 }
