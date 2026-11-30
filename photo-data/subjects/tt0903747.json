@@ -13,8 +13,10 @@
       "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1217,16 +1219,16 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-30T15:46:27.422Z",
-      "checkedAt": "2026-11-30T15:46:27.422Z"
+      "updatedAt": "2026-11-30T19:50:03.312Z",
+      "checkedAt": "2026-11-30T19:50:03.312Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "status": "unmatched",
+      "message": "尚未核对到对应豆瓣档案",
+      "method": "direct",
       "images": [
         {
           "url": "https://img2.doubanio.com/view/photo/sqxs/public/p2534660211.jpg",
@@ -1250,7 +1252,7 @@
         }
       ],
       "updatedAt": "2026-11-30T15:46:41.140Z",
-      "checkedAt": "2026-11-30T15:46:41.140Z"
+      "checkedAt": "2026-11-30T19:50:05.518Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2370,9 +2372,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
         }
       ],
-      "updatedAt": "2026-11-30T15:46:43.945Z",
-      "checkedAt": "2026-11-30T15:46:43.945Z"
+      "updatedAt": "2026-11-30T19:50:08.635Z",
+      "checkedAt": "2026-11-30T19:50:08.635Z"
     }
   },
-  "checkedAt": "2026-11-30T15:46:43.951Z"
+  "checkedAt": "2026-11-30T19:50:08.638Z"
 }
