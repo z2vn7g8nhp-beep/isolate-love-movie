@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNGE4YTljMTctZWYxZi00NDA2LTk4OTItYmEyN2IxOGI3MzY2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1217,8 +1219,8 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-30T02:08:06.071Z",
-      "checkedAt": "2026-11-30T02:08:06.071Z"
+      "updatedAt": "2026-11-30T05:56:20.883Z",
+      "checkedAt": "2026-11-30T05:56:20.883Z"
     },
     "douban": {
       "nextCursor": null,
@@ -1229,7 +1231,7 @@
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-11-30T02:08:10.225Z",
+      "checkedAt": "2026-11-30T05:56:25.150Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1240,16 +1242,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/f4/94/3e/f4943e60149fec568459040545e56fbe.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/f4/94/3e/f4943e60149fec568459040545e56fbe.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/56365432829950562/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/c8/b9/37/c8b937538d75b47cda806d3f9b57e08b.jpg",
           "thumbnail": "https://i.pinimg.com/236x/c8/b9/37/c8b937538d75b47cda806d3f9b57e08b.jpg",
@@ -2399,11 +2391,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Antony%20Starr%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c4/94/7b/c4947be5e69ae0fce319a4f7791f616b.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c4/94/7b/c4947be5e69ae0fce319a4f7791f616b.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Antony%20Starr%20portrait"
         }
       ],
-      "updatedAt": "2026-11-30T02:08:15.116Z",
-      "checkedAt": "2026-11-30T02:08:15.116Z"
+      "updatedAt": "2026-11-30T05:56:27.726Z",
+      "checkedAt": "2026-11-30T05:56:27.726Z"
     }
   },
-  "checkedAt": "2026-11-30T02:08:15.120Z"
+  "checkedAt": "2026-11-30T05:56:27.731Z"
 }
