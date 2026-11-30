@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1217,15 +1219,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-30T08:24:17.898Z",
-      "checkedAt": "2026-11-30T08:24:17.898Z"
+      "updatedAt": "2026-11-30T11:45:13.346Z",
+      "checkedAt": "2026-11-30T11:45:13.346Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "unavailable",
-      "message": "来源响应超时，请稍后重试",
+      "status": "unmatched",
+      "message": "尚未核对到对应豆瓣档案",
       "method": "direct",
       "images": [
         {
@@ -1250,7 +1252,7 @@
         }
       ],
       "updatedAt": "2026-11-30T00:31:38.749Z",
-      "checkedAt": "2026-11-30T08:24:31.667Z"
+      "checkedAt": "2026-11-30T11:45:25.459Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -1260,15 +1262,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/ec/d2/da/ecd2dab8905f817ed4344d8c368973be.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/ec/d2/da/ecd2dab8905f817ed4344d8c368973be.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/f6/e6/f7/f6e6f7ed0b999af5628967cfce401282.jpg",
           "thumbnail": "https://i.pinimg.com/236x/f6/e6/f7/f6e6f7ed0b999af5628967cfce401282.jpg",
@@ -2368,11 +2361,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/57/df/ec/57dfec998f6b9c5b51e7a05d73d2e961.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/57/df/ec/57dfec998f6b9c5b51e7a05d73d2e961.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
         }
       ],
-      "updatedAt": "2026-11-30T08:24:34.291Z",
-      "checkedAt": "2026-11-30T08:24:34.291Z"
+      "updatedAt": "2026-11-30T11:45:28.093Z",
+      "checkedAt": "2026-11-30T11:45:28.093Z"
     }
   },
-  "checkedAt": "2026-11-30T08:24:34.294Z"
+  "checkedAt": "2026-11-30T11:45:28.098Z"
 }
