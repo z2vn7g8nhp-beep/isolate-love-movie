@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNjhjMjVkYzctN2Q5MC00MDBmLWFlZjQtNjkxN2E5MDY1MmUzXkEyXkFqcGc@._V1_.jpg",
@@ -517,19 +519,19 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-11-29T22:31:03.674Z",
-      "checkedAt": "2026-11-29T22:31:03.674Z"
+      "updatedAt": "2026-11-30T00:32:23.981Z",
+      "checkedAt": "2026-11-30T00:32:23.981Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-11-29T22:31:07.943Z",
+      "checkedAt": "2026-11-30T00:32:37.576Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1016,11 +1018,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c8/7e/2c/c87e2cc668170b32b59c4691f538aad9.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c8/7e/2c/c87e2cc668170b32b59c4691f538aad9.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
         }
       ],
-      "updatedAt": "2026-11-29T22:31:10.883Z",
-      "checkedAt": "2026-11-29T22:31:10.883Z"
+      "updatedAt": "2026-11-30T00:32:40.361Z",
+      "checkedAt": "2026-11-30T00:32:40.361Z"
     }
   },
-  "checkedAt": "2026-11-29T22:31:10.885Z"
+  "checkedAt": "2026-11-30T00:32:40.363Z"
 }
