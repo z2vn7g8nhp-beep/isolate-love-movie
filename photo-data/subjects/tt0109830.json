@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTgxMzRiY2ItMGE5My00MGE1LWIyMjYtMDJkYWU5YjE0NzIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-01T09:16:38.452Z",
-      "checkedAt": "2026-12-01T09:16:38.452Z"
+      "updatedAt": "2026-12-01T14:52:10.611Z",
+      "checkedAt": "2026-12-01T14:52:10.611Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkyNzIwIiwib2Zmc2V0IjoyMjh9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkyNzIwIiwib2Zmc2V0IjoyNDB9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2891703914.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2891703914.jpg",
-          "title": "美军越战OG107 尖口袋衬衫，阿甘隶属于美国陆军第九步兵师，由于这支部队的大学生人数相对较多，因此第九步兵师又被称为“大学生步兵师”。图中么有带臂章",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2891703914/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2229651022.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2229651022.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2229651022/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2229650965.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2229650965.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2229650965/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2321342791.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2321342791.jpg",
-          "title": "告白",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2321342791/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2548623989.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2548623989.jpg",
-          "title": "这是我在2018年4月28日截的YouTuber人生胜利组的影片图，恭喜三位获得永久基友徽章一枚！！！(他们因为阿甘正传而成为了朋友，在电影拍摄之前仨互不认识！！！",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2548623989/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p1892935154.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p1892935154.jpg",
-          "title": "你要凭着上帝所给予的做到最好。",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/1892935154/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p1502558498.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1502558498.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/1502558498/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2043801964.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2043801964.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2043801964/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2507771472.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2507771472.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2507771472/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p1097271678.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1097271678.jpg",
-          "title": "好有爱",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/1097271678/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2289302670.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2289302670.jpg",
-          "title": "重温经典发现居然没人发这段经典的。忍不住发了。“四个经典” goddamn 超搞笑的黑人教官，夸张的语气眼神太搞了，典型的黑人幽默。看一次笑一次。被多数人当成傻子的阿甘到了黑人教官嘴里成了智商160的天才，为黑人教官赞一个！黑人教官看人真准啊哈哈哈",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2289302670/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2248879939.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2248879939.jpg",
-          "title": "Forrest Gump · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2248879939/"
-        },
         {
           "url": "https://img2.doubanio.com/view/photo/l/public/p2156881581.jpg",
           "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2156881581.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/960731584/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2496488027.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2496488027.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2496488027/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2496487995.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2496487995.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2496487995/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2496331930.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2496331930.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2496331930/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2496331871.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2496331871.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2496331871/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2496331402.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2496331402.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2496331402/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2494141941.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2494141941.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2494141941/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2254053347.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2254053347.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2254053347/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2254053292.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2254053292.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2254053292/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2254053242.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2254053242.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2254053242/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2254053214.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2254053214.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2254053214/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2254053137.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2254053137.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2254053137/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2248880028.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2248880028.jpg",
+          "title": "Forrest Gump · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2248880028/"
         }
       ],
-      "updatedAt": "2026-12-01T09:16:38.838Z",
-      "checkedAt": "2026-12-01T09:16:38.838Z"
+      "updatedAt": "2026-12-01T14:52:11.033Z",
+      "checkedAt": "2026-12-01T14:52:11.033Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2322,15 +2320,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/e7/12/51/e71251afb22372a9c6ba785c438beb45.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/e7/12/51/e71251afb22372a9c6ba785c438beb45.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Forrest%20Gump%201994%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/45/c2/01/45c20191f54f6c41b07d7df92010c2a6.jpg",
           "thumbnail": "https://i.pinimg.com/236x/45/c2/01/45c20191f54f6c41b07d7df92010c2a6.jpg",
@@ -3477,11 +3466,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Forrest%20Gump%201994%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/da/62/ab/da62abd565f8dac5cdfdb225e124f3cb.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/da/62/ab/da62abd565f8dac5cdfdb225e124f3cb.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Forrest%20Gump%201994%20stills"
         }
       ],
-      "updatedAt": "2026-12-01T09:16:41.884Z",
-      "checkedAt": "2026-12-01T09:16:41.884Z"
+      "updatedAt": "2026-12-01T14:52:13.775Z",
+      "checkedAt": "2026-12-01T14:52:13.775Z"
     }
   },
-  "checkedAt": "2026-12-01T09:16:41.887Z"
+  "checkedAt": "2026-12-01T14:52:13.778Z"
 }
