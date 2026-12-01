@@ -10,34 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BNzQ0ZmU1YmItYzQ0MC00MTE4LTg0NDMtYWRkYmI3MjQyNTczXkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNzQ0ZmU1YmItYzQ0MC00MTE4LTg0NDMtYWRkYmI3MjQyNTczXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Avengers: Endgame (2019)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt4154796/mediaviewer/rm3513880577/",
-          "retrievedVia": "public-image-index"
-        },
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BOWY2OWIwNjAtYmQyNS00MzE0LWFmYmUtYjI3OTFiNzhkODA0XkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BOWY2OWIwNjAtYmQyNS00MzE0LWFmYmUtYjI3OTFiNzhkODA0XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Avengers: Endgame (2019)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt4154796/mediaviewer/rm2669973761/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNmU5ZGY3ZWYtYjNmZS00NGM3LWExNzMtZTFjNWRlMjUzMDFkXkEyXkFqcGc@._V1_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmU5ZGY3ZWYtYjNmZS00NGM3LWExNzMtZTFjNWRlMjUzMDFkXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,13 +1195,33 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt4154796/mediaviewer/rm3391709184",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BNjhmMjdmYzYtMGUxNy00NjFiLTk1YzItYjQxZTc3NWUyZmYwXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNjhmMjdmYzYtMGUxNy00NjFiLTk1YzItYjQxZTc3NWUyZmYwXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Avengers: Endgame (2019)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt4154796/mediaviewer/rm1501672450/",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BYzdmNmQ3NmYtZTE4NS00ZTJiLTk5YjQtYzA2NjA5MTQ2NjIwXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYzdmNmQ3NmYtZTE4NS00ZTJiLTk5YjQtYzA2NjA5MTQ2NjIwXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Avengers: Endgame (2019)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt4154796/mediaviewer/rm254054657",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-01T17:32:45.460Z",
-      "checkedAt": "2026-12-01T17:32:45.460Z"
+      "updatedAt": "2026-12-01T21:42:51.845Z",
+      "checkedAt": "2026-12-01T21:42:51.845Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIyNjEwMDk1OCIsIm9mZnNldCI6MTg0OH0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIyNjEwMDk1OCIsIm9mZnNldCI6MTg2MH0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt4154796/6e601953357cfb3af26033de.webp"
         }
       ],
-      "updatedAt": "2026-12-01T17:32:45.929Z",
-      "checkedAt": "2026-12-01T17:32:45.929Z",
+      "updatedAt": "2026-12-01T21:42:52.278Z",
+      "checkedAt": "2026-12-01T21:42:52.278Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2383,11 +2381,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Avengers%20Endgame%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/65/d5/9e/65d59e41233cdccda4f1680b19b49023.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/65/d5/9e/65d59e41233cdccda4f1680b19b49023.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Avengers%20Endgame%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/ef/ca/3d/efca3d8418e32b620e491f1535b7fd5d.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/ef/ca/3d/efca3d8418e32b620e491f1535b7fd5d.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Avengers%20Endgame%202019%20stills"
         }
       ],
-      "updatedAt": "2026-12-01T17:32:48.722Z",
-      "checkedAt": "2026-12-01T17:32:48.722Z"
+      "updatedAt": "2026-12-01T21:42:54.919Z",
+      "checkedAt": "2026-12-01T21:42:54.919Z"
     }
   },
-  "checkedAt": "2026-12-01T17:32:48.725Z"
+  "checkedAt": "2026-12-01T21:42:54.920Z"
 }
