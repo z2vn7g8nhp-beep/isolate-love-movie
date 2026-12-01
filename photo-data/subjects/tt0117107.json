@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNzg0Njg5MTA4NF5BMl5BanBnXkFtZTYwOTI1MDM5._V1_FMjpg_UX1000_.jpg",
@@ -767,11 +769,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-01T02:57:29.337Z",
-      "checkedAt": "2026-12-01T02:57:29.337Z"
+      "updatedAt": "2026-12-01T09:18:03.649Z",
+      "checkedAt": "2026-12-01T09:18:03.649Z"
     },
     "douban": {
-      "nextCursor": null,
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMzA1NzA5Iiwib2Zmc2V0IjoxMn0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1259,8 +1261,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt0117107/1a0de04a0dec0f8160b4dc9a.webp"
         }
       ],
-      "updatedAt": "2026-12-01T02:57:30.129Z",
-      "checkedAt": "2026-12-01T02:57:30.129Z",
+      "updatedAt": "2026-12-01T09:18:04.751Z",
+      "checkedAt": "2026-12-01T09:18:04.751Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1729,11 +1731,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Mulholland%20Falls%201996%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/d4/af/c7/d4afc73594edd8ece07530dfba8db9cc.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/d4/af/c7/d4afc73594edd8ece07530dfba8db9cc.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Mulholland%20Falls%201996%20stills"
         }
       ],
-      "updatedAt": "2026-12-01T02:57:32.335Z",
-      "checkedAt": "2026-12-01T02:57:32.335Z"
+      "updatedAt": "2026-12-01T09:18:07.572Z",
+      "checkedAt": "2026-12-01T09:18:07.572Z"
     }
   },
-  "checkedAt": "2026-12-01T02:57:32.337Z"
+  "checkedAt": "2026-12-01T09:18:07.573Z"
 }
