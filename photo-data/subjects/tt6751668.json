@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTA1YTZjNzEtMWE5NS00MjEwLTlhNjctNjhmODc0MTc1YTUyXkEyXkFqcGc@._V1_FMjpg_UX320_.jpg",
@@ -1219,71 +1217,17 @@
           "retrievedVia": "public-metadata"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:10.178Z",
-      "checkedAt": "2026-12-01T23:28:10.178Z"
+      "updatedAt": "2026-12-02T04:00:31.919Z",
+      "checkedAt": "2026-12-02T04:00:31.919Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIyNzAxMDc2OCIsIm9mZnNldCI6MjE2MH0",
+      "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2581811543.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2581811543.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2581811543/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2581811542.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2581811542.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2581811542/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2581811540.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2581811540.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2581811540/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2581811539.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2581811539.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2581811539/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2564865456.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2564865456.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2564865456/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2564863034.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2564863034.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2564863034/"
-        },
         {
           "url": "https://img2.doubanio.com/view/photo/l/public/p2564856081.jpg",
           "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2564856081.jpg",
@@ -2309,10 +2253,64 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2588125165/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2580574118.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2580574118.jpg",
+          "title": "“Jessica, only child, Illinois, Chicago, Classmate Kim Jin-mo, he’s your cousin.”",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2580574118/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2571384111.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2571384111.jpg",
+          "title": "有意思的一帧啊 可惜没有高清的",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2571384111/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2676886522.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2676886522.jpg",
+          "title": "2013年就是父女了哈哈哈",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2676886522/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2566079368.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2566079368.jpg",
+          "title": "钱就是熨斗，把一切都烫平了。",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2566079368/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2566079366.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2566079366.jpg",
+          "title": "如果有钱，我会比他们还善良。",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2566079366/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2566079365.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2566079365.jpg",
+          "title": "上层的欲望总是层层裹裹欲盖弥彰。",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2566079365/"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:10.574Z",
-      "checkedAt": "2026-12-01T23:28:10.574Z"
+      "updatedAt": "2026-12-02T04:00:32.288Z",
+      "checkedAt": "2026-12-02T04:00:32.288Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -3073,9 +3071,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:13.799Z",
-      "checkedAt": "2026-12-01T23:28:13.799Z"
+      "updatedAt": "2026-12-02T04:00:34.835Z",
+      "checkedAt": "2026-12-02T04:00:34.835Z"
     }
   },
-  "checkedAt": "2026-12-01T23:28:13.801Z"
+  "checkedAt": "2026-12-02T04:00:34.836Z"
 }

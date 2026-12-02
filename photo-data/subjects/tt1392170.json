@@ -10,44 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BMTM0NjQ4OTgyNV5BMl5BanBnXkFtZTcwOTU2MzQ4Nw@@._V1_QL75_UX500_CR0,47,500,281_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTM0NjQ4OTgyNV5BMl5BanBnXkFtZTcwOTU2MzQ4Nw@@._V1_QL80_UX360_.jpg",
-          "title": "Hunger Games: Le film (2012) - IMDb",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/fr-ca/title/tt1392170/",
-          "retrievedVia": "public-image-index"
-        },
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BZDc4ZTFkNmQtMjVkNy00ZjkxLWFmOWItY2MzNDU3ZjgxY2VlXkEyXkFqcGc@._V1_QL75_UY140_CR63,0,140,140_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZDc4ZTFkNmQtMjVkNy00ZjkxLWFmOWItY2MzNDU3ZjgxY2VlXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Hunger Games (2012) - Full cast & crew - IMDb",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt1392170/fullcredits/",
-          "retrievedVia": "public-image-index"
-        },
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BNWQwYmMwMzMtNjg0Yy00ZjZiLTk0ZjEtZWExYjRmMTZjOTg1XkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNWQwYmMwMzMtNjg0Yy00ZjZiLTk0ZjEtZWExYjRmMTZjOTg1XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Hunger Games (2012)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm3738243329",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTc0MzMxMjI0MF5BMl5BanBnXkFtZTcwNjM5MzI3Nw@@._V1_FMjpg_UX1000_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTc0MzMxMjI0MF5BMl5BanBnXkFtZTcwNjM5MzI3Nw@@._V1_QL80_UX360_.jpg",
@@ -1217,13 +1185,43 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt1392170/",
           "retrievedVia": "public-metadata"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BNTMxZTgyNzYtOTQ4NC00MzY5LWFjNmItN2FlODA4ZDEyYzI0XkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTMxZTgyNzYtOTQ4NC00MzY5LWFjNmItN2FlODA4ZDEyYzI0XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "The Hunger Games (2012)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm2226059776",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BN2YxNGU5OWYtOTVmNC00MTM3LTkzMmMtMzA2ZDgzYWJkODQyXkEyXkFqcGc@._V1_QL75_UX140_CR0,0,140,140_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BN2YxNGU5OWYtOTVmNC00MTM3LTkzMmMtMzA2ZDgzYWJkODQyXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "The Hunger Games (2012) - IMDb",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt1392170",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BNWNkOTUwNjktMDNiMi00ZGFjLWEyMzUtZjI4MTRjYzA0NWFjXkEyXkFqcGc@._V1_QL75_UY140_CR35,0,140,140_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNWNkOTUwNjktMDNiMi00ZGFjLWEyMzUtZjI4MTRjYzA0NWFjXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "The Hunger Games (2012) - Full cast & crew - IMDb",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt1392170/fullcredits/cast",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:18.052Z",
-      "checkedAt": "2026-12-01T23:28:18.052Z"
+      "updatedAt": "2026-12-02T04:00:38.269Z",
+      "checkedAt": "2026-12-02T04:00:38.269Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0IjozOTZ9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0Ijo0MDh9",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt1392170/464332d26f1a73ee00def79d.webp"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:18.441Z",
-      "checkedAt": "2026-12-01T23:28:18.441Z",
+      "updatedAt": "2026-12-02T04:00:38.657Z",
+      "checkedAt": "2026-12-02T04:00:38.657Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2264,11 +2262,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/3d/09/63/3d0963e57df15b95677452963f080253.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/3d/09/63/3d0963e57df15b95677452963f080253.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
         }
       ],
-      "updatedAt": "2026-12-01T23:28:21.426Z",
-      "checkedAt": "2026-12-01T23:28:21.426Z"
+      "updatedAt": "2026-12-02T04:00:41.436Z",
+      "checkedAt": "2026-12-02T04:00:41.436Z"
     }
   },
-  "checkedAt": "2026-12-01T23:28:21.431Z"
+  "checkedAt": "2026-12-02T04:00:41.438Z"
 }
