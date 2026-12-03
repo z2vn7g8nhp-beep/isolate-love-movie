@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 71,
+      "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTU2OTg0NTU1M15BMl5BanBnXkFtZTgwMzU1MjMxODE@._V1_.jpg",
@@ -1219,15 +1217,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-03T04:21:02.943Z",
-      "checkedAt": "2026-12-03T04:21:02.943Z"
+      "updatedAt": "2026-12-03T10:27:23.302Z",
+      "checkedAt": "2026-12-03T10:27:23.302Z"
     },
     "douban": {
-      "nextCursor": null,
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzMDE2MTg3Iiwib2Zmc2V0IjoxMn0",
       "indexOffset": 71,
       "name": "豆瓣",
-      "status": "empty",
-      "message": "该站本页没有更多可读图片",
+      "status": "ok",
+      "message": "从原站读取",
       "method": "direct",
       "images": [
         {
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt0944947/33843911e63231510119d769.webp"
         }
       ],
-      "updatedAt": "2026-12-02T23:37:36.271Z",
-      "checkedAt": "2026-12-03T04:21:07.845Z",
+      "updatedAt": "2026-12-03T10:27:24.676Z",
+      "checkedAt": "2026-12-03T10:27:24.676Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1723,26 +1721,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/8c/08/7e/8c087e48ccbdbc25fdbbcfdd81250910.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/8c/08/7e/8c087e48ccbdbc25fdbbcfdd81250910.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/83879611805962389/",
-          "retrievedVia": "public-pin-widget"
-        },
-        {
-          "url": "https://i.pinimg.com/564x/84/4b/b0/844bb024ca6eb668bd5fe4128b55d6de.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/84/4b/b0/844bb024ca6eb668bd5fe4128b55d6de.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/1077838123304540681/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/0a/80/a0/0a80a0c8b8a404907c5a7efe678f9040.jpg",
           "thumbnail": "https://i.pinimg.com/236x/0a/80/a0/0a80a0c8b8a404907c5a7efe678f9040.jpg",
@@ -2881,11 +2859,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/5c/43/33/5c43331e27a09c3995811aa4b8bca80c.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/5c/43/33/5c43331e27a09c3995811aa4b8bca80c.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/a2/13/78/a21378752185127c817cca39fbefa8b0.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/a2/13/78/a21378752185127c817cca39fbefa8b0.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
         }
       ],
-      "updatedAt": "2026-12-03T04:21:10.684Z",
-      "checkedAt": "2026-12-03T04:21:10.684Z"
+      "updatedAt": "2026-12-03T10:27:27.522Z",
+      "checkedAt": "2026-12-03T10:27:27.522Z"
     }
   },
-  "checkedAt": "2026-12-03T04:21:10.688Z"
+  "checkedAt": "2026-12-03T10:27:27.528Z"
 }
