@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BMWNlN2UzYzktNTE1ZC00ZTI5LTlkZjQtNjczZDE4OTU2MzViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMWNlN2UzYzktNTE1ZC00ZTI5LTlkZjQtNjczZDE4OTU2MzViXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Clayface (2026) - IMDb",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/es/title/tt34890576/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTJmN2UxODEtZGU0OS00ZWM2LTg1ZjctYmYxYjJlYjVjODdjXkEyXkFqcGc@._V1_QL75_UX500_CR0,0,500,281_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTJmN2UxODEtZGU0OS00ZWM2LTg1ZjctYmYxYjJlYjVjODdjXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,13 +1205,23 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt34890576/fullcredits/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BNTBiMzk0YmMtNzRhYy00NGQ4LWFmNTgtNTM3MjYzOWUwMGYwXkEyXkFqcGc@._V1_QL75_UY281_CR31,0,500,281_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTBiMzk0YmMtNzRhYy00NGQ4LWFmNTgtNTM3MjYzOWUwMGYwXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "James Gunn Confirms DC's Batman Villain Movie Clayface Cast Its Star ...",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/news/ni65338660/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-03T20:48:16.790Z",
-      "checkedAt": "2026-12-03T20:48:16.790Z"
+      "updatedAt": "2026-12-04T01:45:58.202Z",
+      "checkedAt": "2026-12-04T01:45:58.202Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6MjQwfQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6MjUyfQ",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1710,8 +1708,8 @@
           "pageUrl": "https://movie.douban.com/photos/photo/2931818582/"
         }
       ],
-      "updatedAt": "2026-12-03T20:48:17.134Z",
-      "checkedAt": "2026-12-03T20:48:17.134Z",
+      "updatedAt": "2026-12-04T01:45:58.565Z",
+      "checkedAt": "2026-12-04T01:45:58.565Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1722,15 +1720,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/a2/59/da/a259da9f2542a7a16dc205792afbd1a4.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/a2/59/da/a259da9f2542a7a16dc205792afbd1a4.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/f5/9d/85/f59d85b42fb17e24cdceaa2c649b6816.jpg",
           "thumbnail": "https://i.pinimg.com/236x/f5/9d/85/f59d85b42fb17e24cdceaa2c649b6816.jpg",
@@ -2805,11 +2794,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/8d/91/6d/8d916d9125c7fd0c6034d433437bfd1f.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/8d/91/6d/8d916d9125c7fd0c6034d433437bfd1f.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-03T20:48:21.113Z",
-      "checkedAt": "2026-12-03T20:48:21.113Z"
+      "updatedAt": "2026-12-04T01:46:04.088Z",
+      "checkedAt": "2026-12-04T01:46:04.088Z"
     }
   },
-  "checkedAt": "2026-12-03T20:48:21.117Z"
+  "checkedAt": "2026-12-04T01:46:04.094Z"
 }
