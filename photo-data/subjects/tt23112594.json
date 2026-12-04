@@ -13,8 +13,10 @@
       "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZGVlZDVmNWQtNjgxNS00MGZkLTlhYjAtMmJlN2M5NmI4NDlkXkEyXkFqcGc@._V1_QL75_UX500_CR0,0,500,281_.jpg",
@@ -1217,15 +1219,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-03T23:29:35.994Z",
-      "checkedAt": "2026-12-03T23:29:35.994Z"
+      "updatedAt": "2026-12-04T04:02:51.388Z",
+      "checkedAt": "2026-12-04T04:02:51.388Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjEzNzc4NCIsIm9mZnNldCI6NjcyfQ",
+      "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "ok",
-      "message": "从原站读取",
+      "status": "empty",
+      "message": "该站本页没有更多可读图片",
       "method": "direct",
       "images": [
         {
@@ -1710,7 +1712,7 @@
         }
       ],
       "updatedAt": "2026-12-03T23:29:37.291Z",
-      "checkedAt": "2026-12-03T23:29:37.291Z",
+      "checkedAt": "2026-12-04T04:03:02.677Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2806,9 +2808,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-03T23:29:39.747Z",
-      "checkedAt": "2026-12-03T23:29:39.747Z"
+      "updatedAt": "2026-12-04T04:03:05.398Z",
+      "checkedAt": "2026-12-04T04:03:05.398Z"
     }
   },
-  "checkedAt": "2026-12-03T23:29:39.750Z"
+  "checkedAt": "2026-12-04T04:03:05.402Z"
 }

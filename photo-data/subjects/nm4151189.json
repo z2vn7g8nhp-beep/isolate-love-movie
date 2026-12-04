@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNjhjMjVkYzctN2Q5MC00MDBmLWFlZjQtNjkxN2E5MDY1MmUzXkEyXkFqcGc@._V1_.jpg",
@@ -519,8 +517,8 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-03T23:29:05.536Z",
-      "checkedAt": "2026-12-03T23:29:05.536Z"
+      "updatedAt": "2026-12-04T04:02:17.766Z",
+      "checkedAt": "2026-12-04T04:02:17.766Z"
     },
     "douban": {
       "nextCursor": null,
@@ -531,7 +529,7 @@
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-03T23:29:09.116Z",
+      "checkedAt": "2026-12-04T04:02:24.533Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1270,11 +1268,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/a6/9c/98/a69c986f2ce6e1aec8da44c1517ad4e2.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/a6/9c/98/a69c986f2ce6e1aec8da44c1517ad4e2.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
         }
       ],
-      "updatedAt": "2026-12-03T23:29:11.633Z",
-      "checkedAt": "2026-12-03T23:29:11.633Z"
+      "updatedAt": "2026-12-04T04:02:26.712Z",
+      "checkedAt": "2026-12-04T04:02:26.712Z"
     }
   },
-  "checkedAt": "2026-12-03T23:29:11.634Z"
+  "checkedAt": "2026-12-04T04:02:26.713Z"
 }
