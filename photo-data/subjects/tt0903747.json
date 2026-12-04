@@ -10,34 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BNjE0OWU2ODctY2U5Ni00ODM0LTljYjEtZGQxNzM1ZjI0YjZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNjE0OWU2ODctY2U5Ni00ODM0LTljYjEtZGQxNzM1ZjI0YjZkXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Breaking Bad (2008)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm1434454272/",
-          "retrievedVia": "public-image-index"
-        },
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BOTc3NDE0MjYwMV5BMl5BanBnXkFtZTcwNTM5Nzc4OQ@@._V1_FMjpg_UX2048_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BOTc3NDE0MjYwMV5BMl5BanBnXkFtZTcwNTM5Nzc4OQ@@._V1_QL80_UX360_.jpg",
-          "title": "Breaking Bad (2008)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm2587875840/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BODg2MTJlNWQtMTBmZC00NWE2LWJkOTUtY2UwNjExZjE2Y2YzXkEyXkFqcGc@._V1_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BODg2MTJlNWQtMTBmZC00NWE2LWJkOTUtY2UwNjExZjE2Y2YzXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,17 +1195,37 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm3633952769/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjg5NTg1OTYzMV5BMl5BanBnXkFtZTgwMjUxMjUzMDE@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjg5NTg1OTYzMV5BMl5BanBnXkFtZTgwMjUxMjUzMDE@._V1_QL80_UX360_.jpg",
+          "title": "Breaking Bad (2008)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm4094484224/",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BM2U3NGRmYzMtNjllNi00OGYwLTgxODgtN2RhMGQxNWY4NGQyXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BM2U3NGRmYzMtNjllNi00OGYwLTgxODgtN2RhMGQxNWY4NGQyXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Breaking Bad (2008)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm751679489/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-04T04:01:25.784Z",
-      "checkedAt": "2026-12-04T04:01:25.784Z"
+      "updatedAt": "2026-12-04T15:24:36.985Z",
+      "checkedAt": "2026-12-04T15:24:36.985Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [
         {
@@ -1252,7 +1250,7 @@
         }
       ],
       "updatedAt": "2026-12-03T13:02:48.187Z",
-      "checkedAt": "2026-12-04T04:01:37.373Z"
+      "checkedAt": "2026-12-04T15:24:50.488Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2372,9 +2370,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
         }
       ],
-      "updatedAt": "2026-12-04T04:01:39.577Z",
-      "checkedAt": "2026-12-04T04:01:39.577Z"
+      "updatedAt": "2026-12-04T15:24:53.319Z",
+      "checkedAt": "2026-12-04T15:24:53.319Z"
     }
   },
-  "checkedAt": "2026-12-04T04:01:39.578Z"
+  "checkedAt": "2026-12-04T15:24:53.323Z"
 }
