@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 71,
+      "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNzg0Njg5MTA4NF5BMl5BanBnXkFtZTYwOTI1MDM5._V1_FMjpg_UX1000_.jpg",
@@ -767,13 +765,63 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm44926722/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BN2UwZTJjZGEtMzBjNy00NDg1LTkzZTgtZTFiMTc3MTNhNGUyXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BN2UwZTJjZGEtMzBjNy00NDg1LTkzZTgtZTFiMTc3MTNhNGUyXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Mulholland Falls (1996)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm307857921/",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjI5MzY0ODk2N15BMl5BanBnXkFtZTcwNTE0MDQ1NA@@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjI5MzY0ODk2N15BMl5BanBnXkFtZTcwNTE0MDQ1NA@@._V1_QL80_UX360_.jpg",
+          "title": "Mulholland Falls (1996)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm556120576/",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BZmJhZGM1MTctNTBhYi00YWRmLTk5YjUtOTI0NjczYWQ1MDdjXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZmJhZGM1MTctNTBhYi00YWRmLTk5YjUtOTI0NjczYWQ1MDdjXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Mulholland Falls (1996)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm727288321",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BZGVhN2VhMWQtOGVhNi00OWYyLWI2YTMtOWJlY2I0YjhkODlhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZGVhN2VhMWQtOGVhNi00OWYyLWI2YTMtOWJlY2I0YjhkODlhXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Mulholland Falls (1996)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm2035911169",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMWE0YWNkMjgtNDJjYS00MDgxLWEyYTgtMjJkMzQ3MTZhOTU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMWE0YWNkMjgtNDJjYS00MDgxLWEyYTgtMjJkMzQ3MTZhOTU5XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Mulholland Falls (1996)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0117107/mediaviewer/rm1494028032",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-07T02:56:32.415Z",
-      "checkedAt": "2026-12-07T02:56:32.415Z"
+      "updatedAt": "2026-12-08T03:51:38.329Z",
+      "checkedAt": "2026-12-08T03:51:38.329Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMzA1NzA5Iiwib2Zmc2V0Ijo4NH0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMzA1NzA5Iiwib2Zmc2V0Ijo5Nn0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1261,8 +1309,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt0117107/1a0de04a0dec0f8160b4dc9a.webp"
         }
       ],
-      "updatedAt": "2026-12-07T02:56:33.196Z",
-      "checkedAt": "2026-12-07T02:56:33.196Z",
+      "updatedAt": "2026-12-08T03:51:39.238Z",
+      "checkedAt": "2026-12-08T03:51:39.238Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1794,11 +1842,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Mulholland%20Falls%201996%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/12/ff/36/12ff36dd32a6cdb7dd751a317c7bc617.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/12/ff/36/12ff36dd32a6cdb7dd751a317c7bc617.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Mulholland%20Falls%201996%20stills"
         }
       ],
-      "updatedAt": "2026-12-07T02:56:36.372Z",
-      "checkedAt": "2026-12-07T02:56:36.372Z"
+      "updatedAt": "2026-12-08T03:51:42.257Z",
+      "checkedAt": "2026-12-08T03:51:42.257Z"
     }
   },
-  "checkedAt": "2026-12-07T02:56:36.373Z"
+  "checkedAt": "2026-12-08T03:51:42.260Z"
 }
