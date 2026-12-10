@@ -13,19 +13,11 @@
       "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BNDZmZTk5ZjEtMDEzYS00MWEwLWE2YjAtOTUwZTRhMmI5NjE2XkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNDZmZTk5ZjEtMDEzYS00MWEwLWE2YjAtOTUwZTRhMmI5NjE2XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Clayface (2026)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt34890576/mediaviewer/rm1353692162/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZWVkNTk3MTYtMDMzNC00M2YxLThlZjUtMDNlZDAzYzAyY2Y2XkEyXkFqcGc@._V1_QL75_UY207_CR114,0,140,207_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BZWVkNTk3MTYtMDMzNC00M2YxLThlZjUtMDNlZDAzYzAyY2Y2XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1215,13 +1207,23 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt34890576/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "Clayface",
+          "kind": "作品海报",
+          "source": "IMDb 公开主图",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt34890576/",
+          "retrievedVia": "public-metadata"
         }
       ],
-      "updatedAt": "2026-12-09T15:32:45.970Z",
-      "checkedAt": "2026-12-09T15:32:45.970Z"
+      "updatedAt": "2026-12-10T23:35:42.553Z",
+      "checkedAt": "2026-12-10T23:35:42.553Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6NzJ9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6ODR9",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1708,8 +1710,8 @@
           "pageUrl": "https://movie.douban.com/photos/photo/2931818582/"
         }
       ],
-      "updatedAt": "2026-12-09T15:32:46.390Z",
-      "checkedAt": "2026-12-09T15:32:46.390Z",
+      "updatedAt": "2026-12-10T23:35:42.941Z",
+      "checkedAt": "2026-12-10T23:35:42.941Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2805,9 +2807,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-09T15:32:49.065Z",
-      "checkedAt": "2026-12-09T15:32:49.065Z"
+      "updatedAt": "2026-12-10T23:35:45.817Z",
+      "checkedAt": "2026-12-10T23:35:45.817Z"
     }
   },
-  "checkedAt": "2026-12-09T15:32:49.067Z"
+  "checkedAt": "2026-12-10T23:35:45.819Z"
 }

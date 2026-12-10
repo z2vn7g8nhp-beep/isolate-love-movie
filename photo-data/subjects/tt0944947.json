@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTU2OTg0NTU1M15BMl5BanBnXkFtZTgwMzU1MjMxODE@._V1_.jpg",
@@ -1219,11 +1217,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-09T15:34:33.014Z",
-      "checkedAt": "2026-12-09T15:34:33.014Z"
+      "updatedAt": "2026-12-10T23:37:08.415Z",
+      "checkedAt": "2026-12-10T23:37:08.415Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzMDE2MTg3Iiwib2Zmc2V0IjoxNDR9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzMDE2MTg3Iiwib2Zmc2V0IjoxNTZ9",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt0944947/33843911e63231510119d769.webp"
         }
       ],
-      "updatedAt": "2026-12-09T15:34:38.878Z",
-      "checkedAt": "2026-12-09T15:34:38.878Z",
+      "updatedAt": "2026-12-10T23:37:10.112Z",
+      "checkedAt": "2026-12-10T23:37:10.112Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1723,16 +1721,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/79/11/0c/79110c1376cdf494b3e41590e419f434.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/79/11/0c/79110c1376cdf494b3e41590e419f434.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/602919468860834295/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/c0/39/24/c03924a3b9e612036f056627371f6770.jpg",
           "thumbnail": "https://i.pinimg.com/236x/c0/39/24/c03924a3b9e612036f056627371f6770.jpg",
@@ -2847,11 +2835,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/8a/5d/1d/8a5d1d905cc7a0351586b4b0d90159eb.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/8a/5d/1d/8a5d1d905cc7a0351586b4b0d90159eb.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
         }
       ],
-      "updatedAt": "2026-12-09T15:34:41.240Z",
-      "checkedAt": "2026-12-09T15:34:41.240Z"
+      "updatedAt": "2026-12-10T23:37:12.800Z",
+      "checkedAt": "2026-12-10T23:37:12.800Z"
     }
   },
-  "checkedAt": "2026-12-09T15:34:41.242Z"
+  "checkedAt": "2026-12-10T23:37:12.802Z"
 }
