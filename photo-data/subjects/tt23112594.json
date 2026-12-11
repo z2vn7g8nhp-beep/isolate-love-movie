@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZGVlZDVmNWQtNjgxNS00MGZkLTlhYjAtMmJlN2M5NmI4NDlkXkEyXkFqcGc@._V1_QL75_UX500_CR0,0,500,281_.jpg",
@@ -1217,11 +1219,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-10T06:00:17.474Z",
-      "checkedAt": "2026-12-10T06:00:17.474Z"
+      "updatedAt": "2026-12-11T12:23:54.562Z",
+      "checkedAt": "2026-12-11T12:23:54.562Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjEzNzc4NCIsIm9mZnNldCI6MTJ9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjEzNzc4NCIsIm9mZnNldCI6MjR9",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1709,8 +1711,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt23112594/9a69e22900791bda0fd19d14.webp"
         }
       ],
-      "updatedAt": "2026-12-10T06:00:19.177Z",
-      "checkedAt": "2026-12-10T06:00:19.177Z",
+      "updatedAt": "2026-12-11T12:24:01.632Z",
+      "checkedAt": "2026-12-11T12:24:01.632Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1721,15 +1723,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/08/be/9b/08be9b1df730e3c03cdf42f0d2fffc51.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/08/be/9b/08be9b1df730e3c03cdf42f0d2fffc51.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/90/08/43/9008433b8b08c5b336b998b593fd235e.webp",
           "thumbnail": "https://i.pinimg.com/236x/90/08/43/9008433b8b08c5b336b998b593fd235e.jpg",
@@ -2804,11 +2797,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/87/50/28/875028edea536e017bd8cdcacc292db0.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/87/50/28/875028edea536e017bd8cdcacc292db0.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-10T06:00:24.880Z",
-      "checkedAt": "2026-12-10T06:00:24.880Z"
+      "updatedAt": "2026-12-11T12:24:04.548Z",
+      "checkedAt": "2026-12-11T12:24:04.548Z"
     }
   },
-  "checkedAt": "2026-12-10T06:00:24.884Z"
+  "checkedAt": "2026-12-11T12:24:04.552Z"
 }

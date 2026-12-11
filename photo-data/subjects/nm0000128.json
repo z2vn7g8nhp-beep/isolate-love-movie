@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTM2MDU3NzEwMV5BMl5BanBnXkFtZTcwODcwNjc5MQ@@._V1_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-10T05:59:10.975Z",
-      "checkedAt": "2026-12-10T05:59:10.975Z"
+      "updatedAt": "2026-12-11T12:22:36.637Z",
+      "checkedAt": "2026-12-11T12:22:36.637Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDE2Njc0Iiwib2Zmc2V0IjoxMjB9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDE2Njc0Iiwib2Zmc2V0IjoxMzJ9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1848833572.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1848833572.jpg",
-          "title": "来治愈一下。",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1848833572/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1926137627.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1926137627.jpg",
-          "title": "做俯卧撑的某人",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1926137627/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p825377192.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p825377192.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/825377192/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2218546631.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2218546631.jpg",
-          "title": "当大叔们还是正太时，你能认出几个？",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2218546631/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2152105519.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2152105519.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2152105519/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1902077242.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1902077242.jpg",
-          "title": "年轻的卖唱生涯",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1902077242/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2367071937.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2367071937.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2367071937/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p802337485.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p802337485.jpg",
-          "title": "这个娇羞滴小样子",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/802337485/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p1303010722.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1303010722.jpg",
-          "title": "russell crowe & kids",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1303010722/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1920595012.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1920595012.jpg",
-          "title": "无敌颜正太萌的戒指亮了",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1920595012/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p1985341545.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p1985341545.jpg",
-          "title": "这不公平。。我什么也没做只是坐在电脑前然后就他妈这么无辜地死了 (source: beggarman8.tumblr.com/",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1985341545/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p1892120341.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p1892120341.jpg",
-          "title": "这张戳中笑点。。。。 这走的是哪里的红毯啊",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1892120341/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/s/public/p1775461126.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1775461126.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27222397/photo/2371168529/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2367069486.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2367069486.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2367069486/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2367069190.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2367069190.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2367069190/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2367069166.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2367069166.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2367069166/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2324793077.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2324793077.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2324793077/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2320269101.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2320269101.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2320269101/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2315922604.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2315922604.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2315922604/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2264160127.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2264160127.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2264160127/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2218196540.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2218196540.jpg",
+          "title": "大家看我萌不萌",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2218196540/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2184169950.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2184169950.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2184169950/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2184168750.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2184168750.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2184168750/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2165980247.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2165980247.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2165980247/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2156716128.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2156716128.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2156716128/"
         }
       ],
-      "updatedAt": "2026-12-10T05:59:11.463Z",
-      "checkedAt": "2026-12-10T05:59:11.463Z"
+      "updatedAt": "2026-12-11T12:22:37.292Z",
+      "checkedAt": "2026-12-11T12:22:37.292Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2322,16 +2320,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/0f/a4/cb/0fa4cbf9ac4c3d43b27271a388df0551.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/0f/a4/cb/0fa4cbf9ac4c3d43b27271a388df0551.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/321585229648982865/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/63/c3/b0/63c3b0035bec7312244e608d252671da.jpg",
           "thumbnail": "https://i.pinimg.com/236x/63/c3/b0/63c3b0035bec7312244e608d252671da.jpg",
@@ -3472,11 +3460,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/79/9b/77/799b7746ed2f11d2f49fa9c3ed0732d7.png",
+          "thumbnail": "https://i.pinimg.com/236x/79/9b/77/799b7746ed2f11d2f49fa9c3ed0732d7.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
         }
       ],
-      "updatedAt": "2026-12-10T05:59:16.281Z",
-      "checkedAt": "2026-12-10T05:59:16.281Z"
+      "updatedAt": "2026-12-11T12:22:40.087Z",
+      "checkedAt": "2026-12-11T12:22:40.087Z"
     }
   },
-  "checkedAt": "2026-12-10T05:59:16.285Z"
+  "checkedAt": "2026-12-11T12:22:40.093Z"
 }
