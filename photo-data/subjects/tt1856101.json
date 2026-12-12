@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNzZlMzgzMjctMDViZC00YmJkLWFlMTItZGM1YmM1YTQwYzI2XkEyXkFqcGc@._V1_.jpg",
@@ -1217,125 +1219,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-10T23:36:35.891Z",
-      "checkedAt": "2026-12-10T23:36:35.891Z"
+      "updatedAt": "2026-12-12T06:13:07.966Z",
+      "checkedAt": "2026-12-12T06:13:07.966Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDUxMjY2MSIsIm9mZnNldCI6NzY4fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDUxMjY2MSIsIm9mZnNldCI6NzgwfQ",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2797448993.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2797448993.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2797448993/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2797448977.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2797448977.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2797448977/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2797448956.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2797448956.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2797448956/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2797448955.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2797448955.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2797448955/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2797448925.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2797448925.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2797448925/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2784267304.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2784267304.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784267304/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2784267243.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2784267243.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784267243/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2784266721.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2784266721.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784266721/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2784266701.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2784266701.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784266701/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2784266682.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2784266682.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784266682/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2784266637.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2784266637.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784266637/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2784266626.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2784266626.jpg",
-          "title": "Blade Runner 2049 · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2784266626/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/l/public/p2784266617.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2784266617.jpg",
@@ -2307,10 +2201,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2552010170/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2552010169.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2552010169.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2552010169/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2552010164.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2552010164.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2552010164/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2552010159.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2552010159.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2552010159/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2552010157.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2552010157.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2552010157/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2552010147.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2552010147.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2552010147/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2550646720.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2550646720.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550646720/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2550028107.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2550028107.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028107/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2550028106.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2550028106.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028106/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2550028105.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2550028105.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028105/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2550028104.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2550028104.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028104/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2550028080.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2550028080.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028080/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2550028079.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2550028079.jpg",
+          "title": "Blade Runner 2049 · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2550028079/"
         }
       ],
-      "updatedAt": "2026-12-10T23:36:36.351Z",
-      "checkedAt": "2026-12-10T23:36:36.351Z"
+      "updatedAt": "2026-12-12T06:13:08.415Z",
+      "checkedAt": "2026-12-12T06:13:08.415Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2320,16 +2322,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/93/7f/ea/937fea777e6daa9cb72334c6ded50a7a.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/93/7f/ea/937fea777e6daa9cb72334c6ded50a7a.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/133278470210653437/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/f2/0d/f4/f20df46ba46f7b8c983732897ab01dd6.jpg",
           "thumbnail": "https://i.pinimg.com/236x/f2/0d/f4/f20df46ba46f7b8c983732897ab01dd6.jpg",
@@ -3450,11 +3442,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Blade%20Runner%202049%202017%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/9a/2a/6c/9a2a6c6f34c55be62278d7e01a642552.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/9a/2a/6c/9a2a6c6f34c55be62278d7e01a642552.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Blade%20Runner%202049%202017%20stills"
         }
       ],
-      "updatedAt": "2026-12-10T23:36:38.754Z",
-      "checkedAt": "2026-12-10T23:36:38.754Z"
+      "updatedAt": "2026-12-12T06:13:11.540Z",
+      "checkedAt": "2026-12-12T06:13:11.540Z"
     }
   },
-  "checkedAt": "2026-12-10T23:36:38.757Z"
+  "checkedAt": "2026-12-12T06:13:11.543Z"
 }
