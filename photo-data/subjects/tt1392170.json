@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 71,
+      "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BMDgzZjQzY2YtNDYzNC00NWU4LTg3N2YtMjIwNWUzODc1ZTc3XkEyXkFqcGc@._V1_QL75_UX140_CR0,1,140,140_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMDgzZjQzY2YtNDYzNC00NWU4LTg3N2YtMjIwNWUzODc1ZTc3XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Hunger Games (2012) - Full cast & crew - IMDb",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt1392170/fullcredits/cast",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNmY3MTQ4ZjUtMGM1MC00YTAxLTg1MzctMjY2MWIwNmZjNGYzXkEyXkFqcGc@._V1_QL75_UY281_CR31,0,500,281_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmY3MTQ4ZjUtMGM1MC00YTAxLTg1MzctMjY2MWIwNmZjNGYzXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,13 +1205,23 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm3760633344/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BYmYyMGMwMzQtYTQxMy00OWZjLWI1YmYtMWNkNWE0Y2JkMDFjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYmYyMGMwMzQtYTQxMy00OWZjLWI1YmYtMWNkNWE0Y2JkMDFjXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "The Hunger Games (2012)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm1803847937/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-12T22:45:42.830Z",
-      "checkedAt": "2026-12-12T22:45:42.830Z"
+      "updatedAt": "2026-12-14T02:13:37.955Z",
+      "checkedAt": "2026-12-14T02:13:37.955Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0IjoxMn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0IjoyNH0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt1392170/464332d26f1a73ee00def79d.webp"
         }
       ],
-      "updatedAt": "2026-12-12T22:45:43.226Z",
-      "checkedAt": "2026-12-12T22:45:43.226Z",
+      "updatedAt": "2026-12-14T02:13:38.304Z",
+      "checkedAt": "2026-12-14T02:13:38.304Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2300,11 +2298,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/b8/c0/9c/b8c09caf3f2f66431dffb22d39d8bc58.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/b8/c0/9c/b8c09caf3f2f66431dffb22d39d8bc58.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/b8/f4/32/b8f43290d49e53e89dc4546a05aacbc7.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/b8/f4/32/b8f43290d49e53e89dc4546a05aacbc7.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
         }
       ],
-      "updatedAt": "2026-12-12T22:45:45.601Z",
-      "checkedAt": "2026-12-12T22:45:45.601Z"
+      "updatedAt": "2026-12-14T02:13:44.315Z",
+      "checkedAt": "2026-12-14T02:13:44.315Z"
     }
   },
-  "checkedAt": "2026-12-12T22:45:45.602Z"
+  "checkedAt": "2026-12-14T02:13:44.316Z"
 }
