@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BNmY3MTQ4ZjUtMGM1MC00YTAxLTg1MzctMjY2MWIwNmZjNGYzXkEyXkFqcGc@._V1_QL75_UY281_CR31,0,500,281_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmY3MTQ4ZjUtMGM1MC00YTAxLTg1MzctMjY2MWIwNmZjNGYzXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Hunger Games Officially Confirms Katniss Everdeen's Replacement - IMDb",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/de/news/ni65917971/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNzk2NzY3ZjctYTViNy00MWZiLTg2ZmEtNmNjOTUxZWNkYTBlXkEyXkFqcGc@._V1_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BNzk2NzY3ZjctYTViNy00MWZiLTg2ZmEtNmNjOTUxZWNkYTBlXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,13 +1205,23 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm1803847937/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjA0NzkzNDk5MV5BMl5BanBnXkFtZTcwNzQ0ODcyNg@@._V1_FMjpg_UX1000_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjA0NzkzNDk5MV5BMl5BanBnXkFtZTcwNzQ0ODcyNg@@._V1_QL80_UX360_.jpg",
+          "title": "The Hunger Games (2012)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt1392170/mediaviewer/rm3687627776",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-15T14:31:26.714Z",
-      "checkedAt": "2026-12-15T14:31:26.714Z"
+      "updatedAt": "2026-12-16T18:25:21.507Z",
+      "checkedAt": "2026-12-16T18:25:21.507Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0IjozNn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNTkyODUzIiwib2Zmc2V0Ijo0OH0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt1392170/464332d26f1a73ee00def79d.webp"
         }
       ],
-      "updatedAt": "2026-12-15T14:31:27.053Z",
-      "checkedAt": "2026-12-15T14:31:27.053Z",
+      "updatedAt": "2026-12-16T18:25:21.868Z",
+      "checkedAt": "2026-12-16T18:25:21.868Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1720,8 +1718,8 @@
       "indexOffset": 36,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
         {
           "url": "https://i.pinimg.com/originals/f6/20/27/f62027c5aa90b9c3bbd921a6405569f2.jpg",
@@ -2320,9 +2318,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%202012%20stills"
         }
       ],
-      "updatedAt": "2026-12-15T14:31:29.890Z",
-      "checkedAt": "2026-12-15T14:31:29.890Z"
+      "updatedAt": "2026-12-16T18:25:29.364Z",
+      "checkedAt": "2026-12-16T18:25:29.364Z"
     }
   },
-  "checkedAt": "2026-12-15T14:31:29.891Z"
+  "checkedAt": "2026-12-16T18:25:29.365Z"
 }

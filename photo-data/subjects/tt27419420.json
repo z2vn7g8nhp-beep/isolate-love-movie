@@ -13,8 +13,10 @@
       "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZGUwODMxNzYtMmI2OS00NjhmLWI4YTQtMWJjNjY1N2ZhNzgxXkEyXkFqcGc@._V1_.jpg",
@@ -567,11 +569,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-15T14:34:57.567Z",
-      "checkedAt": "2026-12-15T14:34:57.567Z"
+      "updatedAt": "2026-12-16T18:27:19.871Z",
+      "checkedAt": "2026-12-16T18:27:19.871Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjM0NDEwMCIsIm9mZnNldCI6MjI4fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjM0NDEwMCIsIm9mZnNldCI6MjQwfQ",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1059,17 +1061,17 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt27419420/3ba08c9b06603d7a83093b39.webp"
         }
       ],
-      "updatedAt": "2026-12-15T14:34:58.947Z",
-      "checkedAt": "2026-12-15T14:34:58.947Z",
+      "updatedAt": "2026-12-16T18:27:20.238Z",
+      "checkedAt": "2026-12-16T18:27:20.238Z",
       "previewLimit": 48
     },
     "pinterest": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "Pinterest",
-      "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "status": "blocked",
+      "message": "来源要求验证访问",
+      "method": "direct",
       "images": [
         {
           "url": "https://i.pinimg.com/originals/fb/c6/60/fbc660dc529635084007e2191202acd9.jpg",
@@ -1766,8 +1768,8 @@
         }
       ],
       "updatedAt": "2026-12-15T14:35:02.002Z",
-      "checkedAt": "2026-12-15T14:35:02.002Z"
+      "checkedAt": "2026-12-16T18:27:27.744Z"
     }
   },
-  "checkedAt": "2026-12-15T14:35:02.003Z"
+  "checkedAt": "2026-12-16T18:27:27.745Z"
 }

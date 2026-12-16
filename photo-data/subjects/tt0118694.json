@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BN2Q4NjllMDgtOTk2Zi00YzM1LWJmOTMtNmRiZDgyZGJmMjQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-15T14:28:44.936Z",
-      "checkedAt": "2026-12-15T14:28:44.936Z"
+      "updatedAt": "2026-12-16T18:24:26.419Z",
+      "checkedAt": "2026-12-16T18:24:26.419Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxNTU3Iiwib2Zmc2V0IjoxNzQwfQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxNTU3Iiwib2Zmc2V0IjoxNzUyfQ",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2920914846.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2920914846.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914846/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914842.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914842.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914842/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2920914841.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2920914841.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914841/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914840.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914840.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914840/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914839.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914839.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914839/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914837.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914837.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914837/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2920914836.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2920914836.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914836/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914833.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914833.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914833/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914832.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914832.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914832/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2920914831.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2920914831.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914831/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914830.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914830.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914830/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2920914823.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914823.jpg",
-          "title": "In the Mood for Love · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2920914823/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/l/public/p2920914822.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2920914822.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2769657453/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2769657452.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2769657452.jpg",
+          "title": "4K画质再看",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2769657452/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740949757.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740949757.jpg",
+          "title": "出售DVD",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740949757/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740948218.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740948218.jpg",
+          "title": "出售DVD",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740948218/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740948158.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740948158.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740948158/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740946520.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740946520.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946520/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2740946516.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2740946516.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946516/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740946508.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740946508.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946508/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2740946446.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2740946446.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946446/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740946438.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740946438.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946438/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2740946434.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2740946434.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946434/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2740946432.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2740946432.jpg",
+          "title": "In the Mood for Love · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946432/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2740946431.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2740946431.jpg",
+          "title": "出售DVD",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2740946431/"
         }
       ],
-      "updatedAt": "2026-12-15T14:28:47.915Z",
-      "checkedAt": "2026-12-15T14:28:47.915Z"
+      "updatedAt": "2026-12-16T18:24:26.818Z",
+      "checkedAt": "2026-12-16T18:24:26.818Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2322,15 +2320,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/e8/09/51/e80951aec0f7f77299f4df8e90bc1a7f.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/e8/09/51/e80951aec0f7f77299f4df8e90bc1a7f.jpg",
-          "title": "51/366 In the Mood for Love Directed by Wong Kar-wai 2000 &#1616;Hong Kong * * * * * #365posterchallenge #posterchallenge #posterdesign #movieposterdesign #vintageposter #Maggie_Cheung #Wong_Kar_wai",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/140244975889345267/"
-        },
         {
           "url": "https://i.pinimg.com/originals/3f/87/be/3f87bec4acef6a9d28cdd2839d09733f.jpg",
           "thumbnail": "https://i.pinimg.com/236x/3f/87/be/3f87bec4acef6a9d28cdd2839d09733f.jpg",
@@ -3409,11 +3398,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=In%20the%20Mood%20for%20Love%202000%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/24/dc/d8/24dcd8f2da22541a60c5b39d1610e639.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/24/dc/d8/24dcd8f2da22541a60c5b39d1610e639.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=In%20the%20Mood%20for%20Love%202000%20stills"
         }
       ],
-      "updatedAt": "2026-12-15T14:28:50.603Z",
-      "checkedAt": "2026-12-15T14:28:50.603Z"
+      "updatedAt": "2026-12-16T18:24:29.940Z",
+      "checkedAt": "2026-12-16T18:24:29.940Z"
     }
   },
-  "checkedAt": "2026-12-15T14:28:50.605Z"
+  "checkedAt": "2026-12-16T18:24:29.945Z"
 }

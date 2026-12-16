@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BYzAyMzQyYzUtNmZmNy00OTkzLWJhZjUtNzNkMTdhYjM3NmE3XkEyXkFqcGc@._V1_QL75_UX140_CR0,0,140,140_.jpg",
@@ -1219,15 +1217,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-15T14:37:22.923Z",
-      "checkedAt": "2026-12-15T14:37:22.923Z"
+      "updatedAt": "2026-12-16T18:28:27.233Z",
+      "checkedAt": "2026-12-16T18:28:27.233Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjEzNzc4NCIsIm9mZnNldCI6NjB9",
+      "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "ok",
-      "message": "从原站读取",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [
         {
@@ -1712,53 +1710,17 @@
         }
       ],
       "updatedAt": "2026-12-15T14:37:24.559Z",
-      "checkedAt": "2026-12-15T14:37:24.559Z",
+      "checkedAt": "2026-12-16T18:29:03.100Z",
       "previewLimit": 48
     },
     "pinterest": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/f7/29/e2/f729e2fe56b5708a21ed0717dccbc311.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/f7/29/e2/f729e2fe56b5708a21ed0717dccbc311.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/a7/55/f2/a755f2c9ac0f6c7cfa89def97b3d65a3.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/a7/55/f2/a755f2c9ac0f6c7cfa89def97b3d65a3.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/44/97/4b/44974bffd6e1e322bffff8ff7ceeef77.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/44/97/4b/44974bffd6e1e322bffff8ff7ceeef77.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/55/ca/cf/55cacfa097381fcd458676c8725ba997.png",
-          "thumbnail": "https://i.pinimg.com/236x/55/ca/cf/55cacfa097381fcd458676c8725ba997.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/62/c9/5a/62c95ae692b9b97545f98744eed8f9e2.png",
           "thumbnail": "https://i.pinimg.com/236x/62/c9/5a/62c95ae692b9b97545f98744eed8f9e2.jpg",
@@ -2803,11 +2765,51 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=VisionQuest%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/dc/bc/ec/dcbcec3798a930841aa21e7903513ffa.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/dc/bc/ec/dcbcec3798a930841aa21e7903513ffa.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/318911217377826489/",
+          "retrievedVia": "public-pin-widget"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/e6/c6/4a/e6c64a1e7ad793e91cfa6269c1297e4c.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/e6/c6/4a/e6c64a1e7ad793e91cfa6269c1297e4c.jpg",
+          "title": "madonna",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/567242515538610608/",
+          "retrievedVia": "public-pin-widget"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/7a/d1/d5/7ad1d59e294ba5a0a4c7379fcf50ab8e.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/7a/d1/d5/7ad1d59e294ba5a0a4c7379fcf50ab8e.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/346917977565117091/",
+          "retrievedVia": "public-pin-widget"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/cc/77/3e/cc773e6387c311b55c0eb411de738988.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/cc/77/3e/cc773e6387c311b55c0eb411de738988.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/427982770833012830/",
+          "retrievedVia": "public-pin-widget"
         }
       ],
-      "updatedAt": "2026-12-15T14:37:27.790Z",
-      "checkedAt": "2026-12-15T14:37:27.790Z"
+      "updatedAt": "2026-12-16T18:29:10.530Z",
+      "checkedAt": "2026-12-16T18:29:10.530Z"
     }
   },
-  "checkedAt": "2026-12-15T14:37:27.797Z"
+  "checkedAt": "2026-12-16T18:29:10.532Z"
 }
