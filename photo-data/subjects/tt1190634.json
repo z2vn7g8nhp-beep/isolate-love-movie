@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BM2U3ZjdmMWUtMGRiMi00ZGJlLTk0MzUtMWI3MzgyZDVjODRmXkEyXkFqcGc@._V1_FMjpg_UX480_.jpg",
@@ -1219,8 +1217,8 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-14T18:01:09.502Z",
-      "checkedAt": "2026-12-14T18:01:09.502Z"
+      "updatedAt": "2026-12-16T07:13:09.027Z",
+      "checkedAt": "2026-12-16T07:13:09.027Z"
     },
     "douban": {
       "nextCursor": null,
@@ -1231,16 +1229,16 @@
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-14T18:01:12.302Z",
+      "checkedAt": "2026-12-16T07:13:20.887Z",
       "previewLimit": 48
     },
     "pinterest": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
         {
           "url": "https://i.pinimg.com/originals/cf/54/f8/cf54f8803f90ae90cf79c88d716f5b26.jpg",
@@ -2078,11 +2076,21 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Boys%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/d5/02/b6/d502b65c944ee8168c474f4627de5db8.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/d5/02/b6/d502b65c944ee8168c474f4627de5db8.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/703756188545073/",
+          "retrievedVia": "public-pin-widget"
         }
       ],
-      "updatedAt": "2026-12-14T18:01:17.542Z",
-      "checkedAt": "2026-12-14T18:01:17.542Z"
+      "updatedAt": "2026-12-16T07:13:28.102Z",
+      "checkedAt": "2026-12-16T07:13:28.102Z"
     }
   },
-  "checkedAt": "2026-12-14T18:01:17.545Z"
+  "checkedAt": "2026-12-16T07:13:28.103Z"
 }

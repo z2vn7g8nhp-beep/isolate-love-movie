@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTM5NDM4ODg3MV5BMl5BanBnXkFtZTcwNTA3MTk3Mw@@._V1_FMjpg_UX1000_.jpg",
@@ -1199,11 +1197,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-14T18:02:01.510Z",
-      "checkedAt": "2026-12-14T18:02:01.510Z"
+      "updatedAt": "2026-12-16T07:14:39.870Z",
+      "checkedAt": "2026-12-16T07:14:39.870Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo5Nn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0IjoxMDh9",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
@@ -2291,26 +2289,17 @@
           "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622996/"
         }
       ],
-      "updatedAt": "2026-12-14T18:02:02.043Z",
-      "checkedAt": "2026-12-14T18:02:02.043Z"
+      "updatedAt": "2026-12-16T07:14:40.473Z",
+      "checkedAt": "2026-12-16T07:14:40.473Z"
     },
     "pinterest": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从原站读取",
-      "method": "browser",
+      "message": "从 Pinterest 官方公开组件读取",
+      "method": "public-pin-widget",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/9e/80/98/9e8098a15ca3c634141adba54daddc7d.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/9e/80/98/9e8098a15ca3c634141adba54daddc7d.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/47076758602685253/"
-        },
         {
           "url": "https://i.pinimg.com/564x/cc/23/6f/cc236f29dd867a52c360762e1519ff3b.jpg",
           "thumbnail": "https://i.pinimg.com/236x/cc/23/6f/cc236f29dd867a52c360762e1519ff3b.jpg",
@@ -3405,11 +3394,21 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/564x/05/a5/cf/05a5cfa9729b507a193fbeea59e34d1c.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/05/a5/cf/05a5cfa9729b507a193fbeea59e34d1c.jpg",
+          "title": "When He Was All Business",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/pin/349803096066945214/",
+          "retrievedVia": "public-pin-widget"
         }
       ],
-      "updatedAt": "2026-12-14T18:02:04.803Z",
-      "checkedAt": "2026-12-14T18:02:04.803Z"
+      "updatedAt": "2026-12-16T07:14:47.562Z",
+      "checkedAt": "2026-12-16T07:14:47.562Z"
     }
   },
-  "checkedAt": "2026-12-14T18:02:04.806Z"
+  "checkedAt": "2026-12-16T07:14:47.564Z"
 }
