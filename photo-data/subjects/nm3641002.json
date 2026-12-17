@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BYmVmNGFkMmItZmYwOC00ZGQ4LWE2YTAtYWYyNzg2ZjIzZGZkXkEyXkFqcGdeQXVyMjIyNzU2OTE@._V1_UY1200_CR85,0,630,1200_AL_.jpg",
@@ -1089,11 +1087,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-16T07:13:48.340Z",
-      "checkedAt": "2026-12-16T07:13:48.340Z"
+      "updatedAt": "2026-12-17T00:39:42.804Z",
+      "checkedAt": "2026-12-17T00:39:42.804Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMzM5NjMwIiwib2Zmc2V0Ijo0OH0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMzM5NjMwIiwib2Zmc2V0Ijo2MH0",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1581,8 +1579,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/nm3641002/c740efbe67828fe563e75d4d.webp"
         }
       ],
-      "updatedAt": "2026-12-16T07:13:48.831Z",
-      "checkedAt": "2026-12-16T07:13:48.831Z",
+      "updatedAt": "2026-12-17T00:39:43.293Z",
+      "checkedAt": "2026-12-17T00:39:43.293Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1590,74 +1588,9 @@
       "indexOffset": 71,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从 Pinterest 官方公开组件读取",
-      "method": "public-pin-widget",
+      "message": "从原站读取",
+      "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/03/7b/0f/037b0fc587c75a2eb411e6b3dfa0a1a4.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/03/7b/0f/037b0fc587c75a2eb411e6b3dfa0a1a4.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/2d/4d/c8/2d4dc838e2fe12a19e03e91c9bf65bd8.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/2d/4d/c8/2d4dc838e2fe12a19e03e91c9bf65bd8.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/32/64/14/32641458962868382feb66069d8de79a.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/32/64/14/32641458962868382feb66069d8de79a.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/4d/44/80/4d4480c3ebcdc362127cf7582f82f248.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/4d/44/80/4d4480c3ebcdc362127cf7582f82f248.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/32/17/49/3217491b7fdf3046bcb867e9a4b57d87.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/32/17/49/3217491b7fdf3046bcb867e9a4b57d87.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/564x/56/5d/5d/565d5d2f47f26436aba5e087b5dd9a98.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/56/5d/5d/565d5d2f47f26436aba5e087b5dd9a98.jpg",
-          "title": "austin abrams at hbo's \"euphoria\" season 2 photo call at goya studios on january 05, 2022 in los angeles, california. photo by jeff kravitz",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/380554237281267497/",
-          "retrievedVia": "public-pin-widget"
-        },
-        {
-          "url": "https://i.pinimg.com/564x/af/c2/8d/afc28d3063b554853e5aa5345c5069d5.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/af/c2/8d/afc28d3063b554853e5aa5345c5069d5.jpg",
-          "title": "unfilt",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/60728294968609369/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/6a/b4/ee/6ab4ee8253f55563cfa577c2ad872211.jpg",
           "thumbnail": "https://i.pinimg.com/236x/6a/b4/ee/6ab4ee8253f55563cfa577c2ad872211.jpg",
@@ -2721,11 +2654,74 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/pin/380554237282192035/",
           "retrievedVia": "public-pin-widget"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c0/13/28/c013281b502ff79c2e7dd5f31fb4ca1e.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c0/13/28/c013281b502ff79c2e7dd5f31fb4ca1e.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/3b/f0/3d/3bf03d0bcf3eb47bbfc4be2b2f71eda0.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/3b/f0/3d/3bf03d0bcf3eb47bbfc4be2b2f71eda0.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/d9/1a/0c/d91a0cf435cd9f4e47468d0202023471.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/d9/1a/0c/d91a0cf435cd9f4e47468d0202023471.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/32/41/16/3241169d7b60501fe85d6b15c256fbbe.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/32/41/16/3241169d7b60501fe85d6b15c256fbbe.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/b6/3a/bb/b63abb4de4c8524e9f8b85f9185cb8e1.png",
+          "thumbnail": "https://i.pinimg.com/236x/b6/3a/bb/b63abb4de4c8524e9f8b85f9185cb8e1.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/85/da/5f/85da5f246cdd1b43375963fda7a146f8.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/85/da/5f/85da5f246cdd1b43375963fda7a146f8.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/0a/c3/53/0ac35390fa1c1a3e6e05dcba7b842cfc.png",
+          "thumbnail": "https://i.pinimg.com/236x/0a/c3/53/0ac35390fa1c1a3e6e05dcba7b842cfc.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Austin%20Abrams%20portrait"
         }
       ],
-      "updatedAt": "2026-12-16T07:13:56.573Z",
-      "checkedAt": "2026-12-16T07:13:56.573Z"
+      "updatedAt": "2026-12-17T00:39:46.038Z",
+      "checkedAt": "2026-12-17T00:39:46.038Z"
     }
   },
-  "checkedAt": "2026-12-16T07:13:56.575Z"
+  "checkedAt": "2026-12-17T00:39:46.042Z"
 }

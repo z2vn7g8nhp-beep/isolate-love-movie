@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTU2OTg0NTU1M15BMl5BanBnXkFtZTgwMzU1MjMxODE@._V1_.jpg",
@@ -1219,11 +1217,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-16T07:15:05.069Z",
-      "checkedAt": "2026-12-16T07:15:05.069Z"
+      "updatedAt": "2026-12-17T00:40:28.924Z",
+      "checkedAt": "2026-12-17T00:40:28.924Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzMDE2MTg3Iiwib2Zmc2V0IjoyMDR9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzMDE2MTg3Iiwib2Zmc2V0IjoyMTZ9",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,8 +1709,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt0944947/33843911e63231510119d769.webp"
         }
       ],
-      "updatedAt": "2026-12-16T07:15:06.572Z",
-      "checkedAt": "2026-12-16T07:15:06.572Z",
+      "updatedAt": "2026-12-17T00:40:30.656Z",
+      "checkedAt": "2026-12-17T00:40:30.656Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1720,126 +1718,9 @@
       "indexOffset": 71,
       "name": "Pinterest",
       "status": "ok",
-      "message": "从 Pinterest 官方公开组件读取",
-      "method": "public-pin-widget",
+      "message": "从原站读取",
+      "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/96/a0/c8/96a0c82c6951495cd6de1d67ace967bf.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/96/a0/c8/96a0c82c6951495cd6de1d67ace967bf.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/ff/74/4f/ff744f1b7f9cfed200e107d957288f03.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/ff/74/4f/ff744f1b7f9cfed200e107d957288f03.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/96/0c/41/960c41924568e36a3761513a75902047.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/96/0c/41/960c41924568e36a3761513a75902047.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/56/f6/6c/56f66c9523ae2bf22145717266d368f0.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/56/f6/6c/56f66c9523ae2bf22145717266d368f0.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/92/f0/23/92f023e5e39fb25f4ba2b294b39615da.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/92/f0/23/92f023e5e39fb25f4ba2b294b39615da.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/7c/69/a5/7c69a56df1e0a8759dd10933b7431238.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/7c/69/a5/7c69a56df1e0a8759dd10933b7431238.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/d2/05/ba/d205ba31131eb41467417585bb455ac4.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/d2/05/ba/d205ba31131eb41467417585bb455ac4.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/20/5b/94/205b9421f55e291be73487bea73fdfc7.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/20/5b/94/205b9421f55e291be73487bea73fdfc7.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/37/83/f2/3783f25057a4786c442f74f3373ebdde.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/37/83/f2/3783f25057a4786c442f74f3373ebdde.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/21/b9/4a/21b94a029345c05bcfd42f967cd74b49.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/21/b9/4a/21b94a029345c05bcfd42f967cd74b49.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/58/07/80/580780e7e3b037eb818f3b317117ec33.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/58/07/80/580780e7e3b037eb818f3b317117ec33.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/3f/d0/53/3fd053984b59bc4cb2f803c91b71f220.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/3f/d0/53/3fd053984b59bc4cb2f803c91b71f220.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/48/2e/87/482e878847baa71f0743805ab14a9a37.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/48/2e/87/482e878847baa71f0743805ab14a9a37.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/70/d8/7f/70d87fd1aa6541d46be7387fd2597835.png",
           "thumbnail": "https://i.pinimg.com/236x/70/d8/7f/70d87fd1aa6541d46be7387fd2597835.jpg",
@@ -2857,11 +2738,128 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/pin/436004807651672665/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/a5/8f/44/a58f44a9557807d8816fac29cb4e3ec4.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/a5/8f/44/a58f44a9557807d8816fac29cb4e3ec4.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/83/89/d4/8389d454d851a2075ee6136b037e0322.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/83/89/d4/8389d454d851a2075ee6136b037e0322.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/30/76/ac/3076ac52d87c04a3dada9c8691cdd715.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/30/76/ac/3076ac52d87c04a3dada9c8691cdd715.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/1e/a6/60/1ea660da8aad271ee5e1929a2c1e6299.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/1e/a6/60/1ea660da8aad271ee5e1929a2c1e6299.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/5f/e6/da/5fe6da322a70f2702627e08e5d7b00e5.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/5f/e6/da/5fe6da322a70f2702627e08e5d7b00e5.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/d1/c1/c0/d1c1c04918879b3fe563adf3e713be69.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/d1/c1/c0/d1c1c04918879b3fe563adf3e713be69.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/20/d4/f6/20d4f6d58ffb54cc9d9d755cb9289356.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/20/d4/f6/20d4f6d58ffb54cc9d9d755cb9289356.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/25/c2/e7/25c2e7c10e566dda23897da728df0819.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/25/c2/e7/25c2e7c10e566dda23897da728df0819.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/cc/e9/33/cce933becbd7c6752d98ffbb796865ef.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/cc/e9/33/cce933becbd7c6752d98ffbb796865ef.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/37/8a/03/378a03f10ae3142e575dbdcd455e0810.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/37/8a/03/378a03f10ae3142e575dbdcd455e0810.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c6/52/1a/c6521a839ff28764a9d89758a6523bca.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c6/52/1a/c6521a839ff28764a9d89758a6523bca.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/2d/48/de/2d48de83d60d08ccda99bfd2cfe68ffd.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/2d/48/de/2d48de83d60d08ccda99bfd2cfe68ffd.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/98/1d/d6/981dd6680c6908237d02f2a1f40f14cf.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/98/1d/d6/981dd6680c6908237d02f2a1f40f14cf.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Game%20of%20Thrones%202011%20stills"
         }
       ],
-      "updatedAt": "2026-12-16T07:15:13.942Z",
-      "checkedAt": "2026-12-16T07:15:13.942Z"
+      "updatedAt": "2026-12-17T00:40:33.686Z",
+      "checkedAt": "2026-12-17T00:40:33.686Z"
     }
   },
-  "checkedAt": "2026-12-16T07:15:13.944Z"
+  "checkedAt": "2026-12-17T00:40:33.690Z"
 }

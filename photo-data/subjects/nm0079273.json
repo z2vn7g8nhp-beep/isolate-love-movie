@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BZmQzM2U2ZWYtZjZlZC00YjEzLTk0NzctZjIwZDljNWVjOTVkXkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZmQzM2U2ZWYtZjZlZC00YjEzLTk0NzctZjIwZDljNWVjOTVkXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Paul Bettany",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/name/nm0079273/mediaviewer/rm1899763713",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTU1MTkyMTk2M15BMl5BanBnXkFtZTYwOTg5MTgz._V1_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTU1MTkyMTk2M15BMl5BanBnXkFtZTYwOTg5MTgz._V1_QL80_UX360_.jpg",
@@ -1217,13 +1205,23 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/name/nm0079273/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMTg2NTc1NzY4Nl5BMl5BanBnXkFtZTgwNzAzNzc1NTM@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTg2NTc1NzY4Nl5BMl5BanBnXkFtZTgwNzAzNzc1NTM@._V1_QL80_UX360_.jpg",
+          "title": "Paul Bettany",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/name/nm0079273/mediaviewer/rm2785296896/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-16T07:12:58.512Z",
-      "checkedAt": "2026-12-16T07:12:58.512Z"
+      "updatedAt": "2026-12-17T00:39:08.368Z",
+      "checkedAt": "2026-12-17T00:39:08.368Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDAzNDgyIiwib2Zmc2V0Ijo0MDh9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDAzNDgyIiwib2Zmc2V0Ijo0MjB9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
@@ -1711,17 +1709,17 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/nm0079273/58a5713edbf7f773cc65455b.webp"
         }
       ],
-      "updatedAt": "2026-12-16T07:12:59.025Z",
-      "checkedAt": "2026-12-16T07:12:59.025Z",
+      "updatedAt": "2026-12-17T00:39:08.982Z",
+      "checkedAt": "2026-12-17T00:39:08.982Z",
       "previewLimit": 48
     },
     "pinterest": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "Pinterest",
-      "status": "blocked",
-      "message": "来源要求验证访问",
-      "method": "direct",
+      "status": "ok",
+      "message": "从原站读取",
+      "method": "browser",
       "images": [
         {
           "url": "https://i.pinimg.com/originals/57/b3/73/57b373dcb059d294d51f996cdc71a735.jpg",
@@ -2677,11 +2675,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Paul%20Bettany%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/5f/85/6b/5f856b80f7d9db8cbc242338026ad8ed.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/5f/85/6b/5f856b80f7d9db8cbc242338026ad8ed.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Paul%20Bettany%20portrait"
         }
       ],
-      "updatedAt": "2026-12-14T18:01:05.265Z",
-      "checkedAt": "2026-12-16T07:13:06.373Z"
+      "updatedAt": "2026-12-17T00:39:11.851Z",
+      "checkedAt": "2026-12-17T00:39:11.851Z"
     }
   },
-  "checkedAt": "2026-12-16T07:13:06.374Z"
+  "checkedAt": "2026-12-17T00:39:11.855Z"
 }
