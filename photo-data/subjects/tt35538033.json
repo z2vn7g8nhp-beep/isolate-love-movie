@@ -13,8 +13,10 @@
       "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZGI2YzBjZDgtNjY0MS00NGIyLThhZjctODEzZmVjZDgzMzE3XkEyXkFqcGc@._V1_QL75_UY281_CR86,0,500,281_.jpg",
@@ -1217,11 +1219,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-17T13:50:31.849Z",
-      "checkedAt": "2026-12-17T13:50:31.849Z"
+      "updatedAt": "2026-12-17T23:06:59.680Z",
+      "checkedAt": "2026-12-17T23:06:59.680Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzA2ODQ0NiIsIm9mZnNldCI6NDIwfQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzA2ODQ0NiIsIm9mZnNldCI6NDMyfQ",
       "indexOffset": 36,
       "name": "豆瓣",
       "status": "ok",
@@ -1709,8 +1711,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt35538033/7596c9b5d716d981ef561d19.webp"
         }
       ],
-      "updatedAt": "2026-12-17T13:50:32.313Z",
-      "checkedAt": "2026-12-17T13:50:32.313Z",
+      "updatedAt": "2026-12-17T23:07:00.050Z",
+      "checkedAt": "2026-12-17T23:07:00.050Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1721,16 +1723,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/00/21/69/002169087ae2d2e841efcd1676359098.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/00/21/69/002169087ae2d2e841efcd1676359098.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/298504281571864981/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/03/d7/7d/03d77dbbf663526fddb5643e618b921d.jpg",
           "thumbnail": "https://i.pinimg.com/236x/03/d7/7d/03d77dbbf663526fddb5643e618b921d.jpg",
@@ -2890,11 +2882,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Resident%20Evil%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/9e/12/23/9e1223bce07404f5c7c93bcecd5f74fb.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/9e/12/23/9e1223bce07404f5c7c93bcecd5f74fb.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Resident%20Evil%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-17T13:50:35.111Z",
-      "checkedAt": "2026-12-17T13:50:35.111Z"
+      "updatedAt": "2026-12-17T23:07:02.681Z",
+      "checkedAt": "2026-12-17T23:07:02.681Z"
     }
   },
-  "checkedAt": "2026-12-17T13:50:35.117Z"
+  "checkedAt": "2026-12-17T23:07:02.684Z"
 }

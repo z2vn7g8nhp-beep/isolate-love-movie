@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BOGQ2YzZkZTQtZDI2Yy00NzZhLWEyNWMtNTE5ZjU1OTJlZmM0XkEyXkFqcGc@._V1_FMjpg_UX1432_.jpg",
@@ -1217,11 +1219,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-17T13:52:19.551Z",
-      "checkedAt": "2026-12-17T13:52:19.551Z"
+      "updatedAt": "2026-12-17T23:08:54.645Z",
+      "checkedAt": "2026-12-17T23:08:54.645Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjkxNTk4OCIsIm9mZnNldCI6Mjg4fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNjkxNTk4OCIsIm9mZnNldCI6MzAwfQ",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1709,8 +1711,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt32558705/088a9a5279b2b1f79a34141f.webp"
         }
       ],
-      "updatedAt": "2026-12-17T13:52:19.997Z",
-      "checkedAt": "2026-12-17T13:52:19.997Z",
+      "updatedAt": "2026-12-17T23:08:55.020Z",
+      "checkedAt": "2026-12-17T23:08:55.020Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1721,51 +1723,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/d6/66/a3/d666a385b917094085c0868d070ebfd3.png",
-          "thumbnail": "https://i.pinimg.com/236x/d6/66/a3/d666a385b917094085c0868d070ebfd3.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/57/ab/96/57ab966c2134bf206540d522f83af6ea.png",
-          "thumbnail": "https://i.pinimg.com/236x/57/ab/96/57ab966c2134bf206540d522f83af6ea.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/20/26/d6/2026d61d643b8450e18a2371cf75abe3.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/20/26/d6/2026d61d643b8450e18a2371cf75abe3.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/92/e2/d7/92e2d7df0d66bf6438696011d053ff28.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/92/e2/d7/92e2d7df0d66bf6438696011d053ff28.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/24/34/a6/2434a66dd8bd0021d8ac66582d566bb1.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/24/34/a6/2434a66dd8bd0021d8ac66582d566bb1.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/a3/b5/39/a3b53957a71eeb735cad4f77b3c26229.jpg",
           "thumbnail": "https://i.pinimg.com/236x/a3/b5/39/a3b53957a71eeb735cad4f77b3c26229.jpg",
@@ -2838,11 +2795,56 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/a0/b3/31/a0b331b981448e2a428d6faa3b150773.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/a0/b3/31/a0b331b981448e2a428d6faa3b150773.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/5b/aa/f4/5baaf464791a03b4117247a957fde8d3.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/5b/aa/f4/5baaf464791a03b4117247a957fde8d3.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/80/e3/0c/80e30c195bd835acc87f66b713280c9d.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/80/e3/0c/80e30c195bd835acc87f66b713280c9d.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/b3/c1/f8/b3c1f8b242f07de7d6854284dcb8d9a1.png",
+          "thumbnail": "https://i.pinimg.com/236x/b3/c1/f8/b3c1f8b242f07de7d6854284dcb8d9a1.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c6/9e/33/c69e33bc252a70d18730fa2671fce8b8.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c6/9e/33/c69e33bc252a70d18730fa2671fce8b8.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Sunrise%20on%20the%20Reaping%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-17T13:52:22.869Z",
-      "checkedAt": "2026-12-17T13:52:22.869Z"
+      "updatedAt": "2026-12-17T23:08:58.119Z",
+      "checkedAt": "2026-12-17T23:08:58.119Z"
     }
   },
-  "checkedAt": "2026-12-17T13:52:22.873Z"
+  "checkedAt": "2026-12-17T23:08:58.122Z"
 }
