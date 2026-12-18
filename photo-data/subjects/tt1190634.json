@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BM2U3ZjdmMWUtMGRiMi00ZGJlLTk0MzUtMWI3MzgyZDVjODRmXkEyXkFqcGc@._V1_FMjpg_UX480_.jpg",
@@ -1217,19 +1219,19 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-18T10:06:15.265Z",
-      "checkedAt": "2026-12-18T10:06:15.265Z"
+      "updatedAt": "2026-12-18T20:50:27.943Z",
+      "checkedAt": "2026-12-18T20:50:27.943Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "blocked",
+      "message": "豆瓣暂时限制了当前请求",
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-18T10:06:27.092Z",
+      "checkedAt": "2026-12-18T20:50:30.818Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2104,11 +2106,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Boys%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/31/e6/2d/31e62d4f1685ca92c2a9a83b4885950f.png",
+          "thumbnail": "https://i.pinimg.com/236x/31/e6/2d/31e62d4f1685ca92c2a9a83b4885950f.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Boys%202019%20stills"
         }
       ],
-      "updatedAt": "2026-12-18T10:06:30.376Z",
-      "checkedAt": "2026-12-18T10:06:30.376Z"
+      "updatedAt": "2026-12-18T20:50:33.955Z",
+      "checkedAt": "2026-12-18T20:50:33.955Z"
     }
   },
-  "checkedAt": "2026-12-18T10:06:30.379Z"
+  "checkedAt": "2026-12-18T20:50:33.957Z"
 }
