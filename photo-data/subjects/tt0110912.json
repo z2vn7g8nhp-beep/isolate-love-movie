@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 71,
+      "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMWY2NTQ4MGUtM2Y4Zi00ZDQ0LTg1NzEtOWQyZWQzZGZmNzNlXkEyXkFqcGc@._V1_FMjpg_UX600_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-metadata"
         }
       ],
-      "updatedAt": "2026-12-19T13:37:30.408Z",
-      "checkedAt": "2026-12-19T13:37:30.408Z"
+      "updatedAt": "2026-12-19T21:42:44.356Z",
+      "checkedAt": "2026-12-19T21:42:44.356Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODMyIiwib2Zmc2V0IjoxMjI0fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODMyIiwib2Zmc2V0IjoxMjM2fQ",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p993897509.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p993897509.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/993897509/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p993897294.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p993897294.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/993897294/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p993897116.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p993897116.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/993897116/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p993896746.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p993896746.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/993896746/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p993896607.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p993896607.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/993896607/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p867868394.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p867868394.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/867868394/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p867868249.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p867868249.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/867868249/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p837594813.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p837594813.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/837594813/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p823677258.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p823677258.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/823677258/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p823675493.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p823675493.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/823675493/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p823675450.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p823675450.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/823675450/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p823675359.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p823675359.jpg",
-          "title": "Pulp Fiction · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/823675359/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/s/public/p823675338.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p823675338.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/948051179/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p1909447343.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1909447343.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1909447343/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p1589565432.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1589565432.jpg",
+          "title": "时间线",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1589565432/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2523530804.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2523530804.jpg",
+          "title": "交流微信 VX：nihaotong321",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2523530804/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p1617348988.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1617348988.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1617348988/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p1743783500.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1743783500.jpg",
+          "title": "从某位神人转来的",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1743783500/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2556032483.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2556032483.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2556032483/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2444872658.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2444872658.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2444872658/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2277895097.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2277895097.jpg",
+          "title": "Mia",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2277895097/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/s/public/p1491692196.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1491692196.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1491692196/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2538384794.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2538384794.jpg",
+          "title": "《低俗小说》台词",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2538384794/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2321726649.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2321726649.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2321726649/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2900050678.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2900050678.jpg",
+          "title": "Pulp Fiction · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2900050678/"
         }
       ],
-      "updatedAt": "2026-12-19T13:37:30.885Z",
-      "checkedAt": "2026-12-19T13:37:30.885Z"
+      "updatedAt": "2026-12-19T21:42:44.802Z",
+      "checkedAt": "2026-12-19T21:42:44.802Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -3155,9 +3153,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Pulp%20Fiction%201994%20stills"
         }
       ],
-      "updatedAt": "2026-12-19T13:37:33.089Z",
-      "checkedAt": "2026-12-19T13:37:33.089Z"
+      "updatedAt": "2026-12-19T21:42:47.429Z",
+      "checkedAt": "2026-12-19T21:42:47.429Z"
     }
   },
-  "checkedAt": "2026-12-19T13:37:33.091Z"
+  "checkedAt": "2026-12-19T21:42:47.431Z"
 }
