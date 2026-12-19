@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTM2MDU3NzEwMV5BMl5BanBnXkFtZTcwODcwNjc5MQ@@._V1_.jpg",
@@ -1217,15 +1219,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-19T00:56:18.868Z",
-      "checkedAt": "2026-12-19T00:56:18.868Z"
+      "updatedAt": "2026-12-19T13:38:45.194Z",
+      "checkedAt": "2026-12-19T13:38:45.194Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDE2Njc0Iiwib2Zmc2V0Ijo2MH0",
+      "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "ok",
-      "message": "从原站读取",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [
         {
@@ -2310,7 +2312,7 @@
         }
       ],
       "updatedAt": "2026-12-19T00:56:19.315Z",
-      "checkedAt": "2026-12-19T00:56:19.315Z"
+      "checkedAt": "2026-12-19T13:39:04.531Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2320,26 +2322,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/44/2a/46/442a46c66a11a1c3f22808dd62052f27.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/44/2a/46/442a46c66a11a1c3f22808dd62052f27.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/328270260355187896/",
-          "retrievedVia": "public-pin-widget"
-        },
-        {
-          "url": "https://i.pinimg.com/564x/bd/2c/b8/bd2cb8d7a09956f4377b50ab0fe8a844.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/bd/2c/b8/bd2cb8d7a09956f4377b50ab0fe8a844.jpg",
-          "title": "Russell Crowe",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/328270260355172754/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/7e/94/94/7e9494c19f5366d379c013d67e2a3603.jpg",
           "thumbnail": "https://i.pinimg.com/236x/7e/94/94/7e9494c19f5366d379c013d67e2a3603.jpg",
@@ -3460,11 +3442,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c7/46/22/c746229ca02334ac9c5aae615bfae5c5.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c7/46/22/c746229ca02334ac9c5aae615bfae5c5.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/81/fe/2f/81fe2ff2aa8c951146a0a4c2021ab64a.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/81/fe/2f/81fe2ff2aa8c951146a0a4c2021ab64a.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
         }
       ],
-      "updatedAt": "2026-12-19T00:56:22.355Z",
-      "checkedAt": "2026-12-19T00:56:22.355Z"
+      "updatedAt": "2026-12-19T13:39:07.016Z",
+      "checkedAt": "2026-12-19T13:39:07.016Z"
     }
   },
-  "checkedAt": "2026-12-19T00:56:22.361Z"
+  "checkedAt": "2026-12-19T13:39:07.018Z"
 }

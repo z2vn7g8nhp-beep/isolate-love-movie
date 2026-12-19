@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BYWEyODM5YTgtYzk3NC00OGFlLTljZDMtNTQ2YzgwYzkxNWMyXkEyXkFqcGc@._V1_.jpg",
@@ -1217,15 +1219,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-19T00:57:16.455Z",
-      "checkedAt": "2026-12-19T00:57:16.455Z"
+      "updatedAt": "2026-12-19T13:41:00.943Z",
+      "checkedAt": "2026-12-19T13:41:00.943Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDIyNjY0Iiwib2Zmc2V0Ijo1MTZ9",
+      "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "ok",
-      "message": "从原站读取",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [
         {
@@ -2310,7 +2312,7 @@
         }
       ],
       "updatedAt": "2026-12-19T00:57:16.963Z",
-      "checkedAt": "2026-12-19T00:57:16.963Z"
+      "checkedAt": "2026-12-19T13:41:19.796Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2320,33 +2322,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/3c/11/ee/3c11eeaef650560889c80498406b6a64.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/3c/11/ee/3c11eeaef650560889c80498406b6a64.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/d4/0e/a5/d40ea59e9641ec2071542cbd188536e2.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/d4/0e/a5/d40ea59e9641ec2071542cbd188536e2.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/d0/ee/eb/d0eeeb22eef1875ec1bf439bc813af51.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/d0/ee/eb/d0eeeb22eef1875ec1bf439bc813af51.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
         {
           "url": "https://i.pinimg.com/originals/32/05/b4/3205b4ab7b767c280235cc798d75b6b7.png",
           "thumbnail": "https://i.pinimg.com/236x/32/05/b4/3205b4ab7b767c280235cc798d75b6b7.jpg",
@@ -3449,11 +3424,38 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/32/52/10/32521059a16982287c40cc02a7b2fcd9.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/32/52/10/32521059a16982287c40cc02a7b2fcd9.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/dc/05/a6/dc05a6282a84458acd220d9bd62640b1.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/dc/05/a6/dc05a6282a84458acd220d9bd62640b1.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/8b/04/e6/8b04e6911e19b4e0bc2a4b741e38d13b.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/8b/04/e6/8b04e6911e19b4e0bc2a4b741e38d13b.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
         }
       ],
-      "updatedAt": "2026-12-19T00:57:19.926Z",
-      "checkedAt": "2026-12-19T00:57:19.926Z"
+      "updatedAt": "2026-12-19T13:41:22.229Z",
+      "checkedAt": "2026-12-19T13:41:22.229Z"
     }
   },
-  "checkedAt": "2026-12-19T00:57:19.930Z"
+  "checkedAt": "2026-12-19T13:41:22.231Z"
 }
