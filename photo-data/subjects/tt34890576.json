@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BYTRjMmIwZTMtZDc4ZC00MThiLWFiYjktZTFkODUxYjYyODUyXkEyXkFqcGc@._V1_QL75_UY107_CR59,0,72,107_.jpg",
@@ -1217,11 +1219,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-19T17:57:24.730Z",
-      "checkedAt": "2026-12-19T17:57:24.730Z"
+      "updatedAt": "2026-12-20T00:08:02.848Z",
+      "checkedAt": "2026-12-20T00:08:02.848Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6MjE2fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIzNzE1NDU5MSIsIm9mZnNldCI6MjI4fQ",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1708,8 +1710,8 @@
           "pageUrl": "https://movie.douban.com/photos/photo/2931818582/"
         }
       ],
-      "updatedAt": "2026-12-19T17:57:25.019Z",
-      "checkedAt": "2026-12-19T17:57:25.019Z",
+      "updatedAt": "2026-12-20T00:08:03.193Z",
+      "checkedAt": "2026-12-20T00:08:03.193Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1720,15 +1722,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/0c/ca/34/0cca34d3d0ad74436e4694e6317aebb4.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/0c/ca/34/0cca34d3d0ad74436e4694e6317aebb4.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/8c/6d/45/8c6d459056577c6bff99ee8a5d3c5dfa.jpg",
           "thumbnail": "https://i.pinimg.com/236x/8c/6d/45/8c6d459056577c6bff99ee8a5d3c5dfa.jpg",
@@ -2803,11 +2796,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/06/6b/99/066b994d5c2930942ad31db3d62236e9.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/06/6b/99/066b994d5c2930942ad31db3d62236e9.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Clayface%202026%20stills"
         }
       ],
-      "updatedAt": "2026-12-19T17:57:28.502Z",
-      "checkedAt": "2026-12-19T17:57:28.502Z"
+      "updatedAt": "2026-12-20T00:08:06.361Z",
+      "checkedAt": "2026-12-20T00:08:06.361Z"
     }
   },
-  "checkedAt": "2026-12-19T17:57:28.504Z"
+  "checkedAt": "2026-12-20T00:08:06.364Z"
 }
