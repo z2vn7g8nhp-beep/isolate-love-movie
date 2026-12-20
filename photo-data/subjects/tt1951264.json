@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMTM4NzQwNDQyNl5BMl5BanBnXkFtZTgwNTI1OTM1MDE@._V1_.jpg",
@@ -1217,11 +1219,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-20T00:07:47.941Z",
-      "checkedAt": "2026-12-20T00:07:47.941Z"
+      "updatedAt": "2026-12-20T11:14:08.795Z",
+      "checkedAt": "2026-12-20T11:14:08.795Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiI2ODc0NDU2Iiwib2Zmc2V0IjoxNDR9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiI2ODc0NDU2Iiwib2Zmc2V0IjoxNTZ9",
       "indexOffset": 1,
       "name": "豆瓣",
       "status": "ok",
@@ -1709,8 +1711,8 @@
           "cachedUrl": "https://z2vn7g8nhp-beep.github.io/isolate-love-movie/photo-data/images/tt1951264/4ca32e17c9fa4e3f88108b4f.webp"
         }
       ],
-      "updatedAt": "2026-12-20T00:07:48.309Z",
-      "checkedAt": "2026-12-20T00:07:48.309Z",
+      "updatedAt": "2026-12-20T11:14:09.211Z",
+      "checkedAt": "2026-12-20T11:14:09.211Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1721,42 +1723,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/39/98/76/3998769b0553f477d04020585e213c95.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/39/98/76/3998769b0553f477d04020585e213c95.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/1e/50/79/1e507946a0753168b832b457211088ac.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/1e/50/79/1e507946a0753168b832b457211088ac.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/d4/ac/d9/d4acd98d80ba5553a8579c571985478c.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/d4/ac/d9/d4acd98d80ba5553a8579c571985478c.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/8c/69/37/8c693719a9692175f17d0b3c2d8f0255.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/8c/69/37/8c693719a9692175f17d0b3c2d8f0255.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/47/26/88/472688b4fc32228eb3ceb5bd70b79015.jpg",
           "thumbnail": "https://i.pinimg.com/236x/47/26/88/472688b4fc32228eb3ceb5bd70b79015.jpg",
@@ -2805,11 +2771,47 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/08/3b/d7/083bd7974f19a9e7c4117326963f5b76.heic",
+          "thumbnail": "https://i.pinimg.com/236x/08/3b/d7/083bd7974f19a9e7c4117326963f5b76.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/52/b8/19/52b8197f7f7c115d26264aef53e60c04.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/52/b8/19/52b8197f7f7c115d26264aef53e60c04.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/43/62/1f/43621fcf168b33843adf53adec494527.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/43/62/1f/43621fcf168b33843adf53adec494527.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/1d/0a/1e/1d0a1ebd4148b17933539eab9f71048d.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/1d/0a/1e/1d0a1ebd4148b17933539eab9f71048d.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Hunger%20Games%20Catching%20Fire%202013%20stills"
         }
       ],
-      "updatedAt": "2026-12-20T00:07:50.930Z",
-      "checkedAt": "2026-12-20T00:07:50.930Z"
+      "updatedAt": "2026-12-20T11:14:11.805Z",
+      "checkedAt": "2026-12-20T11:14:11.805Z"
     }
   },
-  "checkedAt": "2026-12-20T00:07:50.932Z"
+  "checkedAt": "2026-12-20T11:14:11.806Z"
 }

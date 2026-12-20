@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTM5NDM4ODg3MV5BMl5BanBnXkFtZTcwNTA3MTk3Mw@@._V1_FMjpg_UX1000_.jpg",
@@ -1199,44 +1197,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-20T00:09:26.421Z",
-      "checkedAt": "2026-12-20T00:09:26.421Z"
+      "updatedAt": "2026-12-20T11:15:44.644Z",
+      "checkedAt": "2026-12-20T11:15:44.644Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo3Mn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo4NH0",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622789.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622789.jpg",
-          "title": "Kyle Chandler · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622789/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622788.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622788.jpg",
-          "title": "Kyle Chandler · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622788/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622787.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622787.jpg",
-          "title": "Kyle Chandler · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622787/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/l/public/p2558622786.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2558622786.jpg",
@@ -2289,10 +2260,37 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622990/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622849.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622849.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622849/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622848.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622848.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622848/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622847.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622847.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622847/"
         }
       ],
-      "updatedAt": "2026-12-20T00:09:26.879Z",
-      "checkedAt": "2026-12-20T00:09:26.879Z"
+      "updatedAt": "2026-12-20T11:15:46.049Z",
+      "checkedAt": "2026-12-20T11:15:46.049Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2302,24 +2300,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/69/92/d0/6992d01d66115cafe7c12b208c7ad58b.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/69/92/d0/6992d01d66115cafe7c12b208c7ad58b.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/47076758602685248/"
-        },
-        {
-          "url": "https://i.pinimg.com/564x/03/40/2e/03402e65f6fa3ac96c07e0087e8eebee.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/03/40/2e/03402e65f6fa3ac96c07e0087e8eebee.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/47076758602685246/"
-        },
         {
           "url": "https://i.pinimg.com/564x/bb/53/3d/bb533dcb1b0d7f0473c2bd89e0240cf1.jpg",
           "thumbnail": "https://i.pinimg.com/236x/bb/53/3d/bb533dcb1b0d7f0473c2bd89e0240cf1.jpg",
@@ -3406,11 +3386,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/31/c7/e9/31c7e9872759333b5cf36dd156891cff.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/31/c7/e9/31c7e9872759333b5cf36dd156891cff.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/c6/64/0e/c6640e473fe4c804bb5b0786ac2b2303.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/c6/64/0e/c6640e473fe4c804bb5b0786ac2b2303.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
         }
       ],
-      "updatedAt": "2026-12-20T00:09:29.577Z",
-      "checkedAt": "2026-12-20T00:09:29.577Z"
+      "updatedAt": "2026-12-20T11:15:48.583Z",
+      "checkedAt": "2026-12-20T11:15:48.583Z"
     }
   },
-  "checkedAt": "2026-12-20T00:09:29.581Z"
+  "checkedAt": "2026-12-20T11:15:48.585Z"
 }
