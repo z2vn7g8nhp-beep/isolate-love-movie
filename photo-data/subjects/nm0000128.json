@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMmI3NjVjYmMtODZkOC00NDQ3LWE3NDUtNzM0MzA3YmZhYzQyXkEyXkFqcGc@._V1_.jpg",
@@ -1217,125 +1219,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-21T16:18:24.313Z",
-      "checkedAt": "2026-12-21T16:18:24.313Z"
+      "updatedAt": "2026-12-22T04:18:51.940Z",
+      "checkedAt": "2026-12-22T04:18:51.940Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDE2Njc0Iiwib2Zmc2V0Ijo2MH0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDE2Njc0Iiwib2Zmc2V0Ijo3Mn0",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1902077983.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1902077983.jpg",
-          "title": "歌手罗素",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1902077983/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1865245178.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1865245178.jpg",
-          "title": "悲惨世界",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1865245178/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p1854026209.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p1854026209.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1854026209/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p1752368876.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1752368876.jpg",
-          "title": "Russell Crowe fighting in china",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1752368876/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p1429151590.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1429151590.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1429151590/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p1406663716.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1406663716.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1406663716/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/s/public/p1032195576.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1032195576.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/1032195576/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/s/public/p643156759.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p643156759.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/643156759/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2500189119.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2500189119.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2500189119/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2494419481.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2494419481.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2494419481/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2371168545.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2371168545.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2371168545/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2371168529.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2371168529.jpg",
-          "title": "Russell Crowe · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27222397/photo/2371168529/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/l/public/p2367069486.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2367069486.jpg",
@@ -2307,10 +2201,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27222397/photo/2367069503/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2324793110.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2324793110.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2324793110/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2219390960.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2219390960.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2219390960/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2023875553.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2023875553.jpg",
+          "title": "哟你那小夏裙挺好看的嘛",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2023875553/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/s/public/p1032216914.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1032216914.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/1032216914/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p827467730.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p827467730.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/827467730/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/s/public/p802337594.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p802337594.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/802337594/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p643157197.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p643157197.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/643157197/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/s/public/p643157026.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p643157026.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/643157026/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2373884818.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2373884818.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2373884818/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2264160112.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2264160112.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2264160112/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2264160040.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2264160040.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2264160040/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2184168756.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2184168756.jpg",
+          "title": "Russell Crowe · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27222397/photo/2184168756/"
         }
       ],
-      "updatedAt": "2026-12-21T16:18:24.811Z",
-      "checkedAt": "2026-12-21T16:18:24.811Z"
+      "updatedAt": "2026-12-22T04:18:52.509Z",
+      "checkedAt": "2026-12-22T04:18:52.509Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -3456,9 +3458,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Russell%20Crowe%20portrait"
         }
       ],
-      "updatedAt": "2026-12-21T16:18:27.335Z",
-      "checkedAt": "2026-12-21T16:18:27.335Z"
+      "updatedAt": "2026-12-22T04:18:55.418Z",
+      "checkedAt": "2026-12-22T04:18:55.418Z"
     }
   },
-  "checkedAt": "2026-12-21T16:18:27.337Z"
+  "checkedAt": "2026-12-22T04:18:55.422Z"
 }
