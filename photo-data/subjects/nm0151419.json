@@ -13,8 +13,10 @@
       "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTM5NDM4ODg3MV5BMl5BanBnXkFtZTcwNTA3MTk3Mw@@._V1_FMjpg_UX1000_.jpg",
@@ -1197,11 +1199,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-23T00:00:11.580Z",
-      "checkedAt": "2026-12-23T00:00:11.580Z"
+      "updatedAt": "2026-12-23T14:25:48.381Z",
+      "checkedAt": "2026-12-23T14:25:48.381Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0IjoxMn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0IjoyNH0",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
@@ -2289,8 +2291,8 @@
           "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622847/"
         }
       ],
-      "updatedAt": "2026-12-23T00:00:12.047Z",
-      "checkedAt": "2026-12-23T00:00:12.047Z"
+      "updatedAt": "2026-12-23T14:25:49.442Z",
+      "checkedAt": "2026-12-23T14:25:49.442Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2300,15 +2302,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/aa/b7/48/aab7484623ac6666133f6023e100db88.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/aa/b7/48/aab7484623ac6666133f6023e100db88.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/47076758602685243/"
-        },
         {
           "url": "https://i.pinimg.com/736x/99/17/77/991777541458ac07cc7870691074f81a.jpg",
           "thumbnail": "https://i.pinimg.com/236x/99/17/77/991777541458ac07cc7870691074f81a.jpg",
@@ -3404,11 +3397,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/bd/67/d2/bd67d22fcedd76022bec9e10906aef16.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/bd/67/d2/bd67d22fcedd76022bec9e10906aef16.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
         }
       ],
-      "updatedAt": "2026-12-23T00:00:14.667Z",
-      "checkedAt": "2026-12-23T00:00:14.667Z"
+      "updatedAt": "2026-12-23T14:25:52.457Z",
+      "checkedAt": "2026-12-23T14:25:52.457Z"
     }
   },
-  "checkedAt": "2026-12-23T00:00:14.669Z"
+  "checkedAt": "2026-12-23T14:25:52.461Z"
 }
