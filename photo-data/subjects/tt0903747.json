@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BODg2MTJlNWQtMTBmZC00NWE2LWJkOTUtY2UwNjExZjE2Y2YzXkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BODg2MTJlNWQtMTBmZC00NWE2LWJkOTUtY2UwNjExZjE2Y2YzXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Breaking Bad (2008)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm2186702336/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMjE5MDkwMzQ5NF5BMl5BanBnXkFtZTcwNjQ5Nzc4OQ@@._V1_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjE5MDkwMzQ5NF5BMl5BanBnXkFtZTcwNjQ5Nzc4OQ@@._V1_QL80_UX360_.jpg",
@@ -1217,17 +1205,27 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt0903747/mediaviewer/rm751679489/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMWM4NmM0ODctYzRmNi00ZjBmLTgzYmYtMjE2ODM5MjQ1YjVmXkEyXkFqcGdeQXJoYW5uYWg@._V1_QL75_UX500_CR0,0,500,281_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMWM4NmM0ODctYzRmNi00ZjBmLTgzYmYtMjE2ODM5MjQ1YjVmXkEyXkFqcGdeQXJoYW5uYWg@._V1_QL80_UX360_.jpg",
+          "title": "Breaking Bad (Série de TV 2008–2013) - IMDb",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/pt/title/tt0903747/?_ssoLoop=1",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-22T19:40:22.654Z",
-      "checkedAt": "2026-12-22T19:40:22.654Z"
+      "updatedAt": "2026-12-23T06:35:42.511Z",
+      "checkedAt": "2026-12-23T06:35:42.511Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "unavailable",
+      "message": "来源响应超时，请稍后重试",
       "method": "direct",
       "images": [
         {
@@ -1252,7 +1250,7 @@
         }
       ],
       "updatedAt": "2026-12-03T13:02:48.187Z",
-      "checkedAt": "2026-12-22T19:40:26.604Z"
+      "checkedAt": "2026-12-23T06:35:56.062Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -1262,15 +1260,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/ca/7c/28/ca7c28e8aa5aa418ff18339a8e8f253d.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/ca/7c/28/ca7c28e8aa5aa418ff18339a8e8f253d.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/24/96/60/2496604087091c2e2c8709ed26e059fd.jpg",
           "thumbnail": "https://i.pinimg.com/236x/24/96/60/2496604087091c2e2c8709ed26e059fd.jpg",
@@ -2372,11 +2361,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/01/eb/b0/01ebb03fd2f6977b82d7fb1620bfa3b0.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/01/eb/b0/01ebb03fd2f6977b82d7fb1620bfa3b0.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
         }
       ],
-      "updatedAt": "2026-12-22T19:40:29.126Z",
-      "checkedAt": "2026-12-22T19:40:29.126Z"
+      "updatedAt": "2026-12-23T06:35:58.526Z",
+      "checkedAt": "2026-12-23T06:35:58.526Z"
     }
   },
-  "checkedAt": "2026-12-22T19:40:29.128Z"
+  "checkedAt": "2026-12-23T06:35:58.529Z"
 }
