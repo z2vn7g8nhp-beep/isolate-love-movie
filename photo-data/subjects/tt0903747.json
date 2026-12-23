@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMjE5MDkwMzQ5NF5BMl5BanBnXkFtZTcwNjQ5Nzc4OQ@@._V1_.jpg",
@@ -1217,15 +1219,15 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-23T06:35:42.511Z",
-      "checkedAt": "2026-12-23T06:35:42.511Z"
+      "updatedAt": "2026-12-23T20:14:16.213Z",
+      "checkedAt": "2026-12-23T20:14:16.213Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 106,
       "name": "豆瓣",
-      "status": "unavailable",
-      "message": "来源响应超时，请稍后重试",
+      "status": "unmatched",
+      "message": "尚未核对到对应豆瓣档案",
       "method": "direct",
       "images": [
         {
@@ -1250,7 +1252,7 @@
         }
       ],
       "updatedAt": "2026-12-03T13:02:48.187Z",
-      "checkedAt": "2026-12-23T06:35:56.062Z"
+      "checkedAt": "2026-12-23T20:14:18.538Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2372,9 +2374,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Breaking%20Bad%202008%20stills"
         }
       ],
-      "updatedAt": "2026-12-23T06:35:58.526Z",
-      "checkedAt": "2026-12-23T06:35:58.526Z"
+      "updatedAt": "2026-12-23T20:14:21.369Z",
+      "checkedAt": "2026-12-23T20:14:21.369Z"
     }
   },
-  "checkedAt": "2026-12-23T06:35:58.529Z"
+  "checkedAt": "2026-12-23T20:14:21.372Z"
 }
