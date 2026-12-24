@@ -10,7 +10,7 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 1,
+      "indexOffset": 36,
       "name": "IMDb",
       "status": "ok",
       "message": "三站公开图片经搜索索引发现",
@@ -517,19 +517,19 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-23T20:14:59.353Z",
-      "checkedAt": "2026-12-23T20:14:59.353Z"
+      "updatedAt": "2026-12-24T07:55:50.720Z",
+      "checkedAt": "2026-12-24T07:55:50.720Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "blocked",
+      "message": "豆瓣暂时限制了当前请求",
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-23T20:15:01.345Z",
+      "checkedAt": "2026-12-24T07:55:53.079Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -540,15 +540,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/33/0e/82/330e82e00ba37e3710cfc84d10aff603.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/33/0e/82/330e82e00ba37e3710cfc84d10aff603.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
-        },
         {
           "url": "https://i.pinimg.com/originals/f3/a5/8d/f3a58dabe143dd38a786207bd9f7576d.jpg",
           "thumbnail": "https://i.pinimg.com/236x/f3/a5/8d/f3a58dabe143dd38a786207bd9f7576d.jpg",
@@ -1619,11 +1610,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/bd/69/80/bd69806d732718dc36605d1e1336a898.png",
+          "thumbnail": "https://i.pinimg.com/236x/bd/69/80/bd69806d732718dc36605d1e1336a898.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Tom%20Rhys%20Harries%20portrait"
         }
       ],
-      "updatedAt": "2026-12-23T20:15:04.234Z",
-      "checkedAt": "2026-12-23T20:15:04.234Z"
+      "updatedAt": "2026-12-24T07:55:55.640Z",
+      "checkedAt": "2026-12-24T07:55:55.640Z"
     }
   },
-  "checkedAt": "2026-12-23T20:15:04.245Z"
+  "checkedAt": "2026-12-24T07:55:55.642Z"
 }

@@ -13,8 +13,10 @@
       "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BZWU3NzA3NjItNzg3MS00ZTIxLTg1NzktNjJkOTdjOWQ3ZmJjXkEyXkFqcGc@._V1_QL75_UY281_CR31,0,500,281_.jpg",
@@ -1217,125 +1219,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-23T20:15:27.182Z",
-      "checkedAt": "2026-12-23T20:15:27.182Z"
+      "updatedAt": "2026-12-24T07:56:16.511Z",
+      "checkedAt": "2026-12-24T07:56:16.511Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDIyNjY0Iiwib2Zmc2V0IjoxMDh9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDIyNjY0Iiwib2Zmc2V0IjoxMjB9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2908456214.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2908456214.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908456214/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908450740.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908450740.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908450740/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908450739.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908450739.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908450739/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908450738.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908450738.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908450738/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908450737.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908450737.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908450737/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2908411494.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2908411494.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908411494/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2908411456.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2908411456.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908411456/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2908411455.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2908411455.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908411455/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908281283.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908281283.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908281283/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908281277.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908281277.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908281277/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2908281276.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2908281276.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908281276/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2908281270.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2908281270.jpg",
-          "title": "Michelle Yeoh · 豆瓣相册",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27228391/photo/2908281270/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/s/public/p1049263230.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1049263230.jpg",
@@ -2307,10 +2201,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27228391/photo/2234328240/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2234094652.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2234094652.jpg",
+          "title": "梅艳芳",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2234094652/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2232250485.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2232250485.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2232250485/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2212696149.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2212696149.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2212696149/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/s/public/p1100419666.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/s/public/p1100419666.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/1100419666/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p959063249.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p959063249.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/959063249/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2897371843.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2897371843.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2897371843/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2889859429.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2889859429.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889859429/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2889460045.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2889460045.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889460045/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2889325925.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2889325925.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889325925/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2889324302.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2889324302.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889324302/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2889288066.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2889288066.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889288066/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2889086880.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2889086880.jpg",
+          "title": "Michelle Yeoh · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27228391/photo/2889086880/"
         }
       ],
-      "updatedAt": "2026-12-23T20:15:27.756Z",
-      "checkedAt": "2026-12-23T20:15:27.756Z"
+      "updatedAt": "2026-12-24T07:56:17.001Z",
+      "checkedAt": "2026-12-24T07:56:17.001Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2320,33 +2322,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/40/db/5a/40db5a7f80dc3402f99b6807b81a30a2.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/40/db/5a/40db5a7f80dc3402f99b6807b81a30a2.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/2c/55/2d/2c552d37b905c463ce0719cb95c2dfb2.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/2c/55/2d/2c552d37b905c463ce0719cb95c2dfb2.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/a7/fd/37/a7fd37303e50d6178671a833062f0b55.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/a7/fd/37/a7fd37303e50d6178671a833062f0b55.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
-        },
         {
           "url": "https://i.pinimg.com/originals/d3/14/a3/d314a3507cf080bbac7174db674d4fd0.jpg",
           "thumbnail": "https://i.pinimg.com/236x/d3/14/a3/d314a3507cf080bbac7174db674d4fd0.jpg",
@@ -3449,11 +3424,38 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/b2/9a/b0/b29ab04a27650a98b3fc5e617fb113c0.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/b2/9a/b0/b29ab04a27650a98b3fc5e617fb113c0.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/a6/01/a2/a601a20b6f6516020853bd8d618fb052.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/a6/01/a2/a601a20b6f6516020853bd8d618fb052.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/bb/69/6e/bb696e9909b81ee29fbb617ead78ab6e.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/bb/69/6e/bb696e9909b81ee29fbb617ead78ab6e.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Michelle%20Yeoh%20portrait"
         }
       ],
-      "updatedAt": "2026-12-23T20:15:30.559Z",
-      "checkedAt": "2026-12-23T20:15:30.559Z"
+      "updatedAt": "2026-12-24T07:56:19.822Z",
+      "checkedAt": "2026-12-24T07:56:19.822Z"
     }
   },
-  "checkedAt": "2026-12-23T20:15:30.563Z"
+  "checkedAt": "2026-12-24T07:56:19.823Z"
 }
