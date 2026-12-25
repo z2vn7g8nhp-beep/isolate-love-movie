@@ -10,7 +10,7 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
       "message": "三站公开图片经搜索索引发现",
@@ -487,19 +487,19 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-24T15:57:00.331Z",
-      "checkedAt": "2026-12-24T15:57:00.331Z"
+      "updatedAt": "2026-12-25T01:52:33.051Z",
+      "checkedAt": "2026-12-25T01:52:33.051Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "unmatched",
-      "message": "尚未核对到对应豆瓣档案",
+      "status": "blocked",
+      "message": "豆瓣暂时限制了当前请求",
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-24T15:57:07.153Z",
+      "checkedAt": "2026-12-25T01:52:35.896Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -510,15 +510,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/ff/56/e6/ff56e6fc332381cd0789bf210b876308.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/ff/56/e6/ff56e6fc332381cd0789bf210b876308.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Spike%20Fearn%20portrait"
-        },
         {
           "url": "https://i.pinimg.com/originals/37/d8/8c/37d88c3aefb68246862b6e3c84b20be6.jpg",
           "thumbnail": "https://i.pinimg.com/236x/37/d8/8c/37d88c3aefb68246862b6e3c84b20be6.jpg",
@@ -1589,11 +1580,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Spike%20Fearn%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/ef/68/e4/ef68e494bf8e7fc4ea9d92cb20e353e9.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/ef/68/e4/ef68e494bf8e7fc4ea9d92cb20e353e9.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Spike%20Fearn%20portrait"
         }
       ],
-      "updatedAt": "2026-12-24T15:57:10.048Z",
-      "checkedAt": "2026-12-24T15:57:10.048Z"
+      "updatedAt": "2026-12-25T01:52:38.341Z",
+      "checkedAt": "2026-12-25T01:52:38.341Z"
     }
   },
-  "checkedAt": "2026-12-24T15:57:10.053Z"
+  "checkedAt": "2026-12-25T01:52:38.343Z"
 }
