@@ -10,34 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BZWVlMGE2NGQtNjA0Ni00OTgzLTkzZmQtNmNmOTgwYTc5MmI2XkEyXkFqcGc@._V1_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZWVlMGE2NGQtNjA0Ni00OTgzLTkzZmQtNmNmOTgwYTc5MmI2XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Matrix (1999)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0133093/mediaviewer/rm1633981697",
-          "retrievedVia": "public-image-index"
-        },
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BYTFhMmM4YzEtNWFiNS00ZTI2LWFkOGUtNzIxNDU4OTYwZjE5XkEyXkFqcGc@._V1_FMjpg_UX600_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYTFhMmM4YzEtNWFiNS00ZTI2LWFkOGUtNzIxNDU4OTYwZjE5XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "The Matrix (1999)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0133093/mediaviewer/rm3838646017/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNmJmYTU2OTQtOGE5MS00YjJjLTk5MWEtMDY5ODI1OTZlNjlkXkEyXkFqcGc@._V1_FMjpg_UX600_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmJmYTU2OTQtOGE5MS00YjJjLTk5MWEtMDY5ODI1OTZlNjlkXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,127 +1195,39 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/it/title/tt0133093/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMTAyMDc1MTU0MDBeQTJeQWpwZ15BbWU2MDI5MzU3Nw@@._V1_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTAyMDc1MTU0MDBeQTJeQWpwZ15BbWU2MDI5MzU3Nw@@._V1_QL80_UX360_.jpg",
+          "title": "The Matrix (1999)",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/title/tt0133093/mediaviewer/rm2453707008/",
+          "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BYzk1MzU2M2EtMjNiMy00ZGUzLTkzOWItNzA2MDIyYTQwMGNkXkEyXkFqcGc@._V1_QL75_UY281_CR31,0,500,281_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYzk1MzU2M2EtMjNiMy00ZGUzLTkzOWItNzA2MDIyYTQwMGNkXkEyXkFqcGc@._V1_QL80_UX360_.jpg",
+          "title": "The Matrix 5 Can't Avoid Keanu Reeves' Neo & Carrie-Anne Moss' Trinity ...",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/news/ni64519795/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-25T22:13:23.695Z",
-      "checkedAt": "2026-12-25T22:13:23.695Z"
+      "updatedAt": "2026-12-26T09:08:18.260Z",
+      "checkedAt": "2026-12-26T09:08:18.260Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODQzIiwib2Zmc2V0IjozNn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkxODQzIiwib2Zmc2V0Ijo0OH0",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2803155133.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2803155133.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2803155133/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2803154542.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2803154542.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2803154542/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2803154403.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2803154403.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2803154403/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2627955272.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2627955272.jpg",
-          "title": "那么问题来了那个爷的加特林能赢！？",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2627955272/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2591618951.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2591618951.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2591618951/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2591618946.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2591618946.jpg",
-          "title": "童年最爱的电影",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2591618946/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2549418533.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2549418533.jpg",
-          "title": "出售原版",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2549418533/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2545145191.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2545145191.jpg",
-          "title": "《黑客帝国》台词",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2545145191/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2535406741.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2535406741.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2535406741/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2535406734.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2535406734.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2535406734/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2535406719.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2535406719.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2535406719/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2535406718.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2535406718.jpg",
-          "title": "The Matrix · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2535406718/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/l/public/p2535406717.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2535406717.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2432313742/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p987346482.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p987346482.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/987346482/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2627247481.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2627247481.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2627247481/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p1283543407.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p1283543407.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/1283543407/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2651443729.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2651443729.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2651443729/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2432313751.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2432313751.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2432313751/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p987349052.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p987349052.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/987349052/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p987337427.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p987337427.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/987337427/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2872621235.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2872621235.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2872621235/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2621212211.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2621212211.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2621212211/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p987334269.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p987334269.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/987334269/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/s/public/p905777637.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/s/public/p905777637.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/905777637/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/s/public/p987347211.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/s/public/p987347211.jpg",
+          "title": "The Matrix · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/987347211/"
         }
       ],
-      "updatedAt": "2026-12-25T22:13:24.032Z",
-      "checkedAt": "2026-12-25T22:13:24.032Z"
+      "updatedAt": "2026-12-26T09:08:18.652Z",
+      "checkedAt": "2026-12-26T09:08:18.652Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -3444,9 +3442,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=The%20Matrix%201999%20stills"
         }
       ],
-      "updatedAt": "2026-12-25T22:13:26.734Z",
-      "checkedAt": "2026-12-25T22:13:26.734Z"
+      "updatedAt": "2026-12-26T09:08:21.394Z",
+      "checkedAt": "2026-12-26T09:08:21.394Z"
     }
   },
-  "checkedAt": "2026-12-25T22:13:26.737Z"
+  "checkedAt": "2026-12-26T09:08:21.397Z"
 }
