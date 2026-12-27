@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 36,
+      "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNGE4YTljMTctZWYxZi00NDA2LTk4OTItYmEyN2IxOGI3MzY2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1219,8 +1217,8 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-27T14:01:52.896Z",
-      "checkedAt": "2026-12-27T14:01:52.896Z"
+      "updatedAt": "2026-12-27T23:18:58.037Z",
+      "checkedAt": "2026-12-27T23:18:58.037Z"
     },
     "douban": {
       "nextCursor": null,
@@ -1231,7 +1229,7 @@
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-27T14:01:54.130Z",
+      "checkedAt": "2026-12-27T23:18:59.231Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -1242,16 +1240,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/736x/a1/d3/05/a1d305b8ecdd309f2dd6573dc7015e5d.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/a1/d3/05/a1d305b8ecdd309f2dd6573dc7015e5d.jpg",
-          "title": "Homelander, Antony Starr | Boys wallpaper, Antony starr, Antony",
-          "kind": "搜索图片",
-          "source": "Pinterest · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/749075350554046891/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://i.pinimg.com/736x/6d/9c/2a/6d9c2a8eaa323b9d62b8f97552056a8f.jpg",
           "thumbnail": "https://i.pinimg.com/236x/6d/9c/2a/6d9c2a8eaa323b9d62b8f97552056a8f.jpg",
@@ -2376,11 +2364,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Antony%20Starr%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/91/c8/55/91c855e166e8b6bbd8499bdc224e0629.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/91/c8/55/91c855e166e8b6bbd8499bdc224e0629.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Antony%20Starr%20portrait"
         }
       ],
-      "updatedAt": "2026-12-27T14:01:56.724Z",
-      "checkedAt": "2026-12-27T14:01:56.724Z"
+      "updatedAt": "2026-12-27T23:19:01.992Z",
+      "checkedAt": "2026-12-27T23:19:01.992Z"
     }
   },
-  "checkedAt": "2026-12-27T14:01:56.726Z"
+  "checkedAt": "2026-12-27T23:19:01.994Z"
 }
