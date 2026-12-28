@@ -13,8 +13,10 @@
       "indexOffset": 71,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNGE4YTljMTctZWYxZi00NDA2LTk4OTItYmEyN2IxOGI3MzY2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1217,19 +1219,19 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-27T23:18:58.037Z",
-      "checkedAt": "2026-12-27T23:18:58.037Z"
+      "updatedAt": "2026-12-28T12:31:59.644Z",
+      "checkedAt": "2026-12-28T12:31:59.644Z"
     },
     "douban": {
       "nextCursor": null,
       "indexOffset": 1,
       "name": "豆瓣",
-      "status": "blocked",
-      "message": "豆瓣暂时限制了当前请求",
+      "status": "unmatched",
+      "message": "尚未核对到对应豆瓣档案",
       "method": "direct",
       "images": [],
       "updatedAt": null,
-      "checkedAt": "2026-12-27T23:18:59.231Z",
+      "checkedAt": "2026-12-28T12:32:07.340Z",
       "previewLimit": 48
     },
     "pinterest": {
@@ -2375,9 +2377,9 @@
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Antony%20Starr%20portrait"
         }
       ],
-      "updatedAt": "2026-12-27T23:19:01.992Z",
-      "checkedAt": "2026-12-27T23:19:01.992Z"
+      "updatedAt": "2026-12-28T12:32:09.945Z",
+      "checkedAt": "2026-12-28T12:32:09.945Z"
     }
   },
-  "checkedAt": "2026-12-27T23:19:01.994Z"
+  "checkedAt": "2026-12-28T12:32:09.949Z"
 }
