@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BYWY0YjMyYmQtZjk5Yi00ZTEwLWIxMGQtNzk3MjIyYWJkOTUxXkEyXkFqcGc@._V1_.jpg",
@@ -1219,125 +1217,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-28T23:01:03.622Z",
-      "checkedAt": "2026-12-28T23:01:03.622Z"
+      "updatedAt": "2026-12-29T14:02:10.661Z",
+      "checkedAt": "2026-12-29T14:02:10.661Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIyNzAxMDc2OCIsIm9mZnNldCI6NTY0fQ",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIyNzAxMDc2OCIsIm9mZnNldCI6NTc2fQ",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2565805456.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2565805456.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565805456/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2565804604.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2565804604.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804604/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565804600.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565804600.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804600/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565804599.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565804599.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804599/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2565804231.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2565804231.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804231/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565804230.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565804230.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804230/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565804227.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565804227.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804227/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565804223.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565804223.jpg",
-          "title": "기생충",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565804223/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565803617.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565803617.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565803617/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2565803486.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2565803486.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565803486/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2565803217.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2565803217.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565803217/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2565803214.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2565803214.jpg",
-          "title": "Parasite · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2565803214/"
-        },
         {
           "url": "https://img9.doubanio.com/view/photo/l/public/p2565769036.jpg",
           "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2565769036.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2920794568/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2918353635.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2918353635.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353635/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353633.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353633.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353633/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353632.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353632.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353632/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353597.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353597.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353597/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2918353596.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2918353596.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353596/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2918353595.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2918353595.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353595/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2918353594.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2918353594.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353594/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353593.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353593.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353593/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353592.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353592.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353592/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353590.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353590.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353590/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353589.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353589.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353589/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2918353588.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2918353588.jpg",
+          "title": "Parasite · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2918353588/"
         }
       ],
-      "updatedAt": "2026-12-28T23:01:04.017Z",
-      "checkedAt": "2026-12-28T23:01:04.017Z"
+      "updatedAt": "2026-12-29T14:02:11.147Z",
+      "checkedAt": "2026-12-29T14:02:11.147Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2322,24 +2320,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/originals/c9/68/fa/c968faed594f876cdf68ae3b87e572e5.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/c9/68/fa/c968faed594f876cdf68ae3b87e572e5.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
-        },
-        {
-          "url": "https://i.pinimg.com/originals/3b/ea/19/3bea194c984662b67fe5fcc3d4f63c76.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/3b/ea/19/3bea194c984662b67fe5fcc3d4f63c76.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
-        },
         {
           "url": "https://i.pinimg.com/originals/34/a4/05/34a405de6c5ef1d2f2ebad76279acaa7.jpg",
           "thumbnail": "https://i.pinimg.com/236x/34/a4/05/34a405de6c5ef1d2f2ebad76279acaa7.jpg",
@@ -3475,11 +3455,29 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/57/67/5a/57675abc52b87a8989a91f7eeb453d4e.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/57/67/5a/57675abc52b87a8989a91f7eeb453d4e.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/fe/ee/35/feee3579785a04f36143a4d778ae0085.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/fe/ee/35/feee3579785a04f36143a4d778ae0085.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Parasite%202019%20stills"
         }
       ],
-      "updatedAt": "2026-12-28T23:01:06.633Z",
-      "checkedAt": "2026-12-28T23:01:06.633Z"
+      "updatedAt": "2026-12-29T14:02:13.763Z",
+      "checkedAt": "2026-12-29T14:02:13.763Z"
     }
   },
-  "checkedAt": "2026-12-28T23:01:06.636Z"
+  "checkedAt": "2026-12-29T14:02:13.765Z"
 }
