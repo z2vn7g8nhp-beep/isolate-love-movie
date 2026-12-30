@@ -10,24 +10,12 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
-        {
-          "url": "https://m.media-amazon.com/images/M/MV5BZmNkYzAxNWYtZjdjZS00MmFiLTg1ZjUtNzgzZTljMDczZjk4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZmNkYzAxNWYtZjdjZS00MmFiLTg1ZjUtNzgzZTljMDczZjk4XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
-          "title": "Amélie (2001)",
-          "kind": "搜索图片",
-          "source": "IMDb · 搜索索引",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.imdb.com/title/tt0211915/mediaviewer/rm3975907841/",
-          "retrievedVia": "public-image-index"
-        },
         {
           "url": "https://m.media-amazon.com/images/M/MV5BMjdlOTA5MTAtYjk3OS00MjdlLTgyMzEtYTU4ZDM2MDVmOTQ4XkEyXkFqcGc@._V1_FMjpg_UX1024_.jpg",
           "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjdlOTA5MTAtYjk3OS00MjdlLTgyMzEtYTU4ZDM2MDVmOTQ4XkEyXkFqcGc@._V1_QL80_UX360_.jpg",
@@ -1217,127 +1205,29 @@
           "license": "版权归原权利人",
           "pageUrl": "https://www.imdb.com/title/tt0211915/mediaviewer/rm2135217410/",
           "retrievedVia": "public-image-index"
+        },
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BNTBiYmVlNzUtNDg5MC00M2M3LWFlNWMtN2U3NDVmNzFmNTJlXkEyXkFqcGdeQWplZmZscA@@._V1_QL75_UX500_CR0,0,500,281_.jpg",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTBiYmVlNzUtNDg5MC00M2M3LWFlNWMtN2U3NDVmNzFmNTJlXkEyXkFqcGdeQWplZmZscA@@._V1_QL80_UX360_.jpg",
+          "title": "Amélie (2001) - IMDb",
+          "kind": "搜索图片",
+          "source": "IMDb · 搜索索引",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.imdb.com/es-es/title/tt0211915/",
+          "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-29T14:01:59.065Z",
-      "checkedAt": "2026-12-29T14:01:59.065Z"
+      "updatedAt": "2026-12-30T02:16:24.834Z",
+      "checkedAt": "2026-12-30T02:16:24.834Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkyMjE1Iiwib2Zmc2V0Ijo3NDR9",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMjkyMjE1Iiwib2Zmc2V0Ijo3NTZ9",
       "indexOffset": 106,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2871720790.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2871720790.jpg",
-          "title": "在画面中心喝水的女孩。",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2871720790/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2681764638.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2681764638.jpg",
-          "title": "一组情头 hhh",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2681764638/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2681764636.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2681764636.jpg",
-          "title": "一组情头 hhh",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2681764636/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2619935311.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2619935311.jpg",
-          "title": "能一直盯下去",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935311/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2619935307.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2619935307.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935307/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2619935283.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2619935283.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935283/"
-        },
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2619935281.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2619935281.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935281/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2619935278.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2619935278.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935278/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2619935277.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2619935277.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935277/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2619935276.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2619935276.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935276/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2619935275.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2619935275.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935275/"
-        },
-        {
-          "url": "https://img9.doubanio.com/view/photo/l/public/p2619935274.jpg",
-          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2619935274.jpg",
-          "title": "Amélie · 豆瓣相册",
-          "kind": "作品图片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://movie.douban.com/photos/photo/2619935274/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/l/public/p2619935273.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2619935273.jpg",
@@ -2309,10 +2199,118 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://movie.douban.com/photos/photo/2542286453/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2542286452.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2542286452.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286452/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2542286371.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2542286371.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286371/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2542286370.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2542286370.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286370/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2542286369.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2542286369.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286369/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2542286367.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2542286367.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286367/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2542286366.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2542286366.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286366/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2542286364.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2542286364.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286364/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2542286363.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2542286363.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2542286363/"
+        },
+        {
+          "url": "https://img2.doubanio.com/view/photo/l/public/p2460639041.jpg",
+          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2460639041.jpg",
+          "title": "超心疼啊……",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2460639041/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2395130375.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2395130375.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2395130375/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2294764546.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2294764546.jpg",
+          "title": "眼眸子真好看",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2294764546/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2257319646.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2257319646.jpg",
+          "title": "Amélie · 豆瓣相册",
+          "kind": "作品图片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://movie.douban.com/photos/photo/2257319646/"
         }
       ],
-      "updatedAt": "2026-12-29T14:01:59.441Z",
-      "checkedAt": "2026-12-29T14:01:59.441Z"
+      "updatedAt": "2026-12-30T02:16:25.272Z",
+      "checkedAt": "2026-12-30T02:16:25.272Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2322,16 +2320,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/70/26/01/702601b8fe4fbd0cd9ed6ddd72a85369.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/70/26/01/702601b8fe4fbd0cd9ed6ddd72a85369.jpg",
-          "title": "Pinterest 搜索图片",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/365776801003759156/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/0e/5b/cc/0e5bcc0b42e4aaee40d515bea79d768c.jpg",
           "thumbnail": "https://i.pinimg.com/236x/0e/5b/cc/0e5bcc0b42e4aaee40d515bea79d768c.jpg",
@@ -3474,11 +3462,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Am%C3%A9lie%202001%20stills"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/8a/d4/44/8ad444f27b0c883a453ed86175b8a3aa.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/8a/d4/44/8ad444f27b0c883a453ed86175b8a3aa.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Am%C3%A9lie%202001%20stills"
         }
       ],
-      "updatedAt": "2026-12-29T14:02:02.050Z",
-      "checkedAt": "2026-12-29T14:02:02.050Z"
+      "updatedAt": "2026-12-30T02:16:28.098Z",
+      "checkedAt": "2026-12-30T02:16:28.098Z"
     }
   },
-  "checkedAt": "2026-12-29T14:02:02.052Z"
+  "checkedAt": "2026-12-30T02:16:28.103Z"
 }
