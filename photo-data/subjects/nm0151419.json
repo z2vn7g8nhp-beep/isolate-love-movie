@@ -13,8 +13,10 @@
       "indexOffset": 106,
       "name": "IMDb",
       "status": "ok",
-      "message": "三站公开图片经搜索索引发现",
-      "method": "public-image-index",
+      "message": "相册暂不可读，已读取 IMDb 公开主图",
+      "method": "public-metadata",
+      "limited": true,
+      "upstreamStatus": "blocked",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTM5NDM4ODg3MV5BMl5BanBnXkFtZTcwNTA3MTk3Mw@@._V1_FMjpg_UX1000_.jpg",
@@ -1197,11 +1199,11 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-30T09:56:56.540Z",
-      "checkedAt": "2026-12-30T09:56:56.540Z"
+      "updatedAt": "2026-12-31T00:06:39.364Z",
+      "checkedAt": "2026-12-31T00:06:39.364Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo0OH0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo2MH0",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
@@ -2289,8 +2291,8 @@
           "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622787/"
         }
       ],
-      "updatedAt": "2026-12-30T09:56:57.089Z",
-      "checkedAt": "2026-12-30T09:56:57.089Z"
+      "updatedAt": "2026-12-31T00:06:40.058Z",
+      "checkedAt": "2026-12-31T00:06:40.058Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2300,16 +2302,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/a1/dd/b8/a1ddb8b3b5d8da9e3a21a57c54499802.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/a1/dd/b8/a1ddb8b3b5d8da9e3a21a57c54499802.jpg",
-          "title": "When He Was Seriously a Perfect 10",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/349803096066945218/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/ad/ce/cd/adcecda5ed14a099a261d2d5f65a1b67.jpg",
           "thumbnail": "https://i.pinimg.com/236x/ad/ce/cd/adcecda5ed14a099a261d2d5f65a1b67.jpg",
@@ -3395,11 +3387,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/68/ee/3d/68ee3d922124e80b0fe1df9eef66ea7f.jpg",
+          "thumbnail": "https://i.pinimg.com/236x/68/ee/3d/68ee3d922124e80b0fe1df9eef66ea7f.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
         }
       ],
-      "updatedAt": "2026-12-30T09:56:59.561Z",
-      "checkedAt": "2026-12-30T09:56:59.561Z"
+      "updatedAt": "2026-12-31T00:06:43.057Z",
+      "checkedAt": "2026-12-31T00:06:43.057Z"
     }
   },
-  "checkedAt": "2026-12-30T09:56:59.563Z"
+  "checkedAt": "2026-12-31T00:06:43.060Z"
 }
