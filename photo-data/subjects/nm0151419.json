@@ -10,13 +10,11 @@
   "sources": {
     "imdb": {
       "nextCursor": null,
-      "indexOffset": 106,
+      "indexOffset": 1,
       "name": "IMDb",
       "status": "ok",
-      "message": "相册暂不可读，已读取 IMDb 公开主图",
-      "method": "public-metadata",
-      "limited": true,
-      "upstreamStatus": "blocked",
+      "message": "三站公开图片经搜索索引发现",
+      "method": "public-image-index",
       "images": [
         {
           "url": "https://m.media-amazon.com/images/M/MV5BNTM5NDM4ODg3MV5BMl5BanBnXkFtZTcwNTA3MTk3Mw@@._V1_FMjpg_UX1000_.jpg",
@@ -1199,44 +1197,17 @@
           "retrievedVia": "public-image-index"
         }
       ],
-      "updatedAt": "2026-12-31T15:48:52.394Z",
-      "checkedAt": "2026-12-31T15:48:52.394Z"
+      "updatedAt": "2027-01-01T03:19:01.076Z",
+      "checkedAt": "2027-01-01T03:19:01.076Z"
     },
     "douban": {
-      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo3Mn0",
+      "nextCursor": "eyJzb3VyY2UiOiJkb3ViYW4iLCJkb3ViYW4iOiIxMDQ5NjA3Iiwib2Zmc2V0Ijo4NH0",
       "indexOffset": 71,
       "name": "豆瓣",
       "status": "ok",
       "message": "从原站读取",
       "method": "direct",
       "images": [
-        {
-          "url": "https://img2.doubanio.com/view/photo/l/public/p2558380101.jpg",
-          "thumbnail": "https://img2.doubanio.com/view/photo/m/public/p2558380101.jpg",
-          "title": "Kyle Chandler speaks onstage during the FYC red carpet for Hulu's \"Catch-22\" at Television Academy on May 08, 2019 in Los Angeles, California. (May 7, 2019 - Source: Erik Voake/Getty Images North America)",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558380101/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2558380098.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558380098.jpg",
-          "title": "Kyle Chandler speaks onstage during the FYC red carpet for Hulu's \"Catch-22\" at Television Academy on May 08, 2019 in Los Angeles, California. (May 7, 2019 - Source: Erik Voake/Getty Images North America)",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558380098/"
-        },
-        {
-          "url": "https://img3.doubanio.com/view/photo/l/public/p2558379970.jpg",
-          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558379970.jpg",
-          "title": "Kyle Chandler is seen at 'Jimmy Kimmel Live' in Los Angeles, California. (May 8, 2019 - Source: Rb/Bauergriffin.Com)",
-          "kind": "人物照片",
-          "source": "豆瓣 相册",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558379970/"
-        },
         {
           "url": "https://img3.doubanio.com/view/photo/l/public/p2558379969.jpg",
           "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558379969.jpg",
@@ -2289,10 +2260,37 @@
           "source": "豆瓣 相册",
           "license": "版权归原权利人",
           "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622787/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2558622786.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2558622786.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622786/"
+        },
+        {
+          "url": "https://img9.doubanio.com/view/photo/l/public/p2558622785.jpg",
+          "thumbnail": "https://img9.doubanio.com/view/photo/m/public/p2558622785.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622785/"
+        },
+        {
+          "url": "https://img3.doubanio.com/view/photo/l/public/p2558622783.jpg",
+          "thumbnail": "https://img3.doubanio.com/view/photo/m/public/p2558622783.jpg",
+          "title": "Kyle Chandler · 豆瓣相册",
+          "kind": "人物照片",
+          "source": "豆瓣 相册",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.douban.com/personage/27255370/photo/2558622783/"
         }
       ],
-      "updatedAt": "2026-12-31T15:48:52.929Z",
-      "checkedAt": "2026-12-31T15:48:52.929Z"
+      "updatedAt": "2027-01-01T03:19:01.782Z",
+      "checkedAt": "2027-01-01T03:19:01.782Z"
     },
     "pinterest": {
       "nextCursor": null,
@@ -2302,16 +2300,6 @@
       "message": "从原站读取",
       "method": "browser",
       "images": [
-        {
-          "url": "https://i.pinimg.com/564x/63/d4/02/63d402be663df9a34bdfe5123ea44589.jpg",
-          "thumbnail": "https://i.pinimg.com/236x/63/d4/02/63d402be663df9a34bdfe5123ea44589.jpg",
-          "title": "When He Smoldered Like a Pro",
-          "kind": "搜索图片",
-          "source": "Pinterest 搜索",
-          "license": "版权归原权利人",
-          "pageUrl": "https://www.pinterest.com/pin/349803096066945215/",
-          "retrievedVia": "public-pin-widget"
-        },
         {
           "url": "https://i.pinimg.com/564x/b3/75/5c/b3755cd3eb5f31f45cf48b2b7b7afde1.jpg",
           "thumbnail": "https://i.pinimg.com/236x/b3/75/5c/b3755cd3eb5f31f45cf48b2b7b7afde1.jpg",
@@ -3394,11 +3382,20 @@
           "source": "Pinterest 搜索",
           "license": "版权归原权利人",
           "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
+        },
+        {
+          "url": "https://i.pinimg.com/originals/ce/b3/ff/ceb3ffc618513faa6b0a8a21dba22298.png",
+          "thumbnail": "https://i.pinimg.com/236x/ce/b3/ff/ceb3ffc618513faa6b0a8a21dba22298.jpg",
+          "title": "Pinterest 搜索图片",
+          "kind": "搜索图片",
+          "source": "Pinterest 搜索",
+          "license": "版权归原权利人",
+          "pageUrl": "https://www.pinterest.com/search/pins/?q=Kyle%20Chandler%20portrait"
         }
       ],
-      "updatedAt": "2026-12-31T15:48:55.685Z",
-      "checkedAt": "2026-12-31T15:48:55.685Z"
+      "updatedAt": "2027-01-01T03:19:04.412Z",
+      "checkedAt": "2027-01-01T03:19:04.412Z"
     }
   },
-  "checkedAt": "2026-12-31T15:48:55.688Z"
+  "checkedAt": "2027-01-01T03:19:04.414Z"
 }
